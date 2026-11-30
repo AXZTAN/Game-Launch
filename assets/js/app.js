@@ -1,81 +1,10 @@
 
-const games = [
-  {
-    id: "gta-6",
-    title: "Grand Theft Auto VI",
-    date: "2026-11-19",
-    platforms: ["PlayStation 5", "Xbox Series X|S"],
-    genre: "Action",
-    type: "AAA",
-    popularity: 100,
-    developer: "Rockstar Games",
-    image: "",
-    status: "Upcoming"
-  },
-  {
-    id: "marvel-wolverine",
-    title: "Marvel's Wolverine",
-    date: "2026-09-15",
-    platforms: ["PlayStation 5"],
-    genre: "Action",
-    type: "AAA",
-    popularity: 92,
-    developer: "Insomniac Games",
-    image: "",
-    status: "Upcoming"
-  },
-  {
-    id: "fable",
-    title: "Fable",
-    date: "2026-10-01",
-    platforms: ["PC", "Xbox Series X|S"],
-    genre: "RPG",
-    type: "AAA",
-    popularity: 88,
-    developer: "Playground Games",
-    image: "",
-    status: "Upcoming"
-  },
-  {
-    id: "control-resonant",
-    title: "Control Resonant",
-    date: "2026-12-31",
-    platforms: ["PC", "PlayStation 5", "Xbox Series X|S"],
-    genre: "Action",
-    type: "AAA",
-    popularity: 82,
-    developer: "Remedy Entertainment",
-    image: "",
-    status: "Upcoming"
-  },
-  {
-    id: "pragmata",
-    title: "PRAGMATA",
-    date: "2026-12-31",
-    platforms: ["PC", "PlayStation 5", "Xbox Series X|S"],
-    genre: "Adventure",
-    type: "AAA",
-    popularity: 79,
-    developer: "Capcom",
-    image: "",
-    status: "Upcoming"
-  },
-  {
-    id: "light-no-fire",
-    title: "Light No Fire",
-    date: "2026-12-31",
-    platforms: ["PC"],
-    genre: "Adventure",
-    type: "Indie",
-    popularity: 75,
-    developer: "Hello Games",
-    image: "",
-    status: "Upcoming"
-  }
-];
+const DATA_URL = "data/games.json";
 
-// These are illustrative preview records, not verified release data.
-// Replace them with validated provider data before public launch.
+let games = [];
+let watchlist = JSON.parse(
+  localStorage.getItem("gameLaunchWatchlist") || "[]"
+);
 
 const gameGrid = document.getElementById("gameGrid");
 const gameSearch = document.getElementById("gameSearch");
@@ -83,25 +12,24 @@ const globalSearch = document.getElementById("globalSearch");
 const platformFilter = document.getElementById("platformFilter");
 const sortFilter = document.getElementById("sortFilter");
 
-let watchlist = JSON.parse(
-  localStorage.getItem("gameLaunchWatchlist") || "[]"
-);
-
-function saveWatchlist() {
-  localStorage.setItem(
-    "gameLaunchWatchlist",
-    JSON.stringify(watchlist)
-  );
-
-  updateStatistics();
+function escapeHTML(value = "") {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  })[char]);
 }
 
 function formatDate(dateString) {
-  if (!dateString || dateString.endsWith("-12-31")) {
-    return "Date to be confirmed";
-  }
+  if (!dateString) return "Release date unconfirmed";
 
   const date = new Date(dateString + "T12:00:00");
+
+  if (Number.isNaN(date.getTime())) {
+    return "Release date unconfirmed";
+  }
 
   return date.toLocaleDateString(undefined, {
     day: "numeric",
@@ -112,31 +40,39 @@ function formatDate(dateString) {
 
 function getFilteredGames() {
   const searchTerm = (
-    gameSearch?.value ||
-    globalSearch?.value ||
-    ""
+    gameSearch?.value || globalSearch?.value || ""
   ).trim().toLowerCase();
 
   const selectedPlatform = platformFilter?.value || "all";
   const sorting = sortFilter?.value || "popular";
 
   let filtered = games.filter(game => {
-    const matchesSearch =
-      game.title.toLowerCase().includes(searchTerm) ||
-      game.genre.toLowerCase().includes(searchTerm) ||
-      game.developer.toLowerCase().includes(searchTerm);
+    const searchableText = [
+      game.title,
+      ...(game.genre || []),
+      game.developer,
+      game.publisher
+    ].join(" ").toLowerCase();
+
+    const matchesSearch = searchableText.includes(searchTerm);
 
     const matchesPlatform =
       selectedPlatform === "all" ||
-      game.platforms.includes(selectedPlatform);
+      (game.platforms || []).includes(selectedPlatform);
 
     return matchesSearch && matchesPlatform;
   });
 
   if (sorting === "popular") {
-    filtered.sort((a, b) => b.popularity - a.popularity);
+    filtered.sort((a, b) =>
+      (b.popularity_score ?? -1) - (a.popularity_score ?? -1)
+    );
   } else if (sorting === "date") {
-    filtered.sort((a, b) => a.date.localeCompare(b.date));
+    filtered.sort((a, b) => {
+      if (!a.release_date) return 1;
+      if (!b.release_date) return -1;
+      return a.release_date.localeCompare(b.release_date);
+    });
   } else if (sorting === "name") {
     filtered.sort((a, b) => a.title.localeCompare(b.title));
   }
@@ -160,44 +96,49 @@ function renderGames() {
 
   gameGrid.innerHTML = filteredGames.map(game => {
     const saved = watchlist.includes(game.id);
+    const title = escapeHTML(game.title);
+    const image = game.cover_image;
+    const genres = (game.genre || []).map(escapeHTML).join(" · ");
+    const platforms = (game.platforms || []).map(escapeHTML).join(" · ");
+    const releaseType = escapeHTML(game.release_type || "Game");
+
+    const art = image
+      ? `<img src="${escapeHTML(image)}" alt="${title}" loading="lazy">`
+      : `<span class="game-art-placeholder">${title.substring(0, 2).toUpperCase()}</span>`;
 
     return `
       <article class="game-card">
-        <div class="game-art">
-          ${
-            game.image
-              ? `<img src="${game.image}" alt="${game.title}" loading="lazy">`
-              : `<span class="game-art-placeholder">${game.title.substring(0, 2).toUpperCase()}</span>`
-          }
-        </div>
+        <div class="game-art">${art}</div>
 
         <div class="game-info">
           <div class="game-meta">
             <span class="game-tag upcoming">Upcoming</span>
-            <span class="game-tag">${game.genre}</span>
-            <span class="game-tag">${game.type}</span>
+            <span class="game-tag">${releaseType}</span>
+            <span class="game-tag">${genres || "Genre TBA"}</span>
           </div>
 
-          <h3>${game.title}</h3>
+          <h3>${title}</h3>
 
           <div class="game-date">
-            ${formatDate(game.date)}
+            ${formatDate(game.release_date)}
           </div>
 
           <div class="game-platforms">
-            ${game.platforms.join(" · ")}
+            ${platforms || "Platforms TBA"}
           </div>
 
           <div class="game-actions">
             <button
               class="watch-button ${saved ? "saved" : ""}"
-              data-watch="${game.id}"
+              data-watch="${escapeHTML(game.id)}"
             >
               ${saved ? "✓ Saved" : "+ Watchlist"}
             </button>
 
             <span class="game-score">
-              Preview score: ${game.popularity}
+              ${game.popularity_score == null
+                ? "Not yet ranked"
+                : "Popularity: " + escapeHTML(game.popularity_score)}
             </span>
           </div>
         </div>
@@ -214,45 +155,65 @@ function updateStatistics() {
 
   const now = new Date();
 
-  const monthlyCount = games.filter(game => {
-    const date = new Date(game.date + "T12:00:00");
+  const upcomingGames = games.filter(game =>
+    game.status === "upcoming" ||
+    game.status === "preview"
+  );
+
+  const monthlyGames = games.filter(game => {
+    if (!game.release_date) return false;
+
+    const date = new Date(game.release_date + "T12:00:00");
 
     return (
       date.getFullYear() === now.getFullYear() &&
       date.getMonth() === now.getMonth()
     );
-  }).length;
+  });
 
   if (total) total.textContent = games.length;
-  if (upcoming) upcoming.textContent = games.length;
-  if (monthly) monthly.textContent = monthlyCount;
+  if (upcoming) upcoming.textContent = upcomingGames.length;
+  if (monthly) monthly.textContent = monthlyGames.length;
   if (saved) saved.textContent = watchlist.length;
 }
 
 function renderFeaturedGame() {
   const featured = document.getElementById("featuredGame");
-
   if (!featured) return;
 
-  const game = [...games].sort(
-    (a, b) => b.popularity - a.popularity
-  )[0];
+  const game = [...games]
+    .filter(item => item.status !== "released")
+    .sort((a, b) =>
+      (b.popularity_score ?? -1) - (a.popularity_score ?? -1)
+    )[0];
 
-  if (!game) return;
+  if (!game) {
+    featured.innerHTML = "<div><h2>No featured game available</h2></div>";
+    return;
+  }
 
   featured.innerHTML = `
     <div>
-      <span class="featured-tag">PREVIEW SPOTLIGHT</span>
-      <h2>${game.title}</h2>
+      <span class="featured-tag">CATALOGUE SPOTLIGHT</span>
+      <h2>${escapeHTML(game.title)}</h2>
       <p>
-        ${game.genre} · ${game.platforms.join(", ")}
+        ${(game.genre || []).map(escapeHTML).join(" · ")}
         <br>
-        Expected release: ${formatDate(game.date)}
+        Release: ${formatDate(game.release_date)}
         <br>
-        Developer: ${game.developer}
+        Developer: ${escapeHTML(game.developer || "To be announced")}
       </p>
     </div>
   `;
+}
+
+function saveWatchlist() {
+  localStorage.setItem(
+    "gameLaunchWatchlist",
+    JSON.stringify(watchlist)
+  );
+
+  updateStatistics();
 }
 
 function toggleWatchlist(gameId) {
@@ -268,13 +229,13 @@ function toggleWatchlist(gameId) {
 
 gameGrid?.addEventListener("click", event => {
   const button = event.target.closest("[data-watch]");
-
   if (!button) return;
 
   toggleWatchlist(button.dataset.watch);
 });
 
 gameSearch?.addEventListener("input", renderGames);
+
 globalSearch?.addEventListener("input", () => {
   if (gameSearch) gameSearch.value = globalSearch.value;
   renderGames();
@@ -287,10 +248,7 @@ sortFilter?.addEventListener("change", renderGames);
 const themeToggle = document.getElementById("themeToggle");
 
 function applyTheme(theme) {
-  document.body.classList.toggle(
-    "light-theme",
-    theme === "light"
-  );
+  document.body.classList.toggle("light-theme", theme === "light");
 
   if (themeToggle) {
     themeToggle.textContent = theme === "light" ? "☾" : "☀";
@@ -299,16 +257,12 @@ function applyTheme(theme) {
   localStorage.setItem("gameLaunchTheme", theme);
 }
 
-applyTheme(
-  localStorage.getItem("gameLaunchTheme") || "dark"
-);
+applyTheme(localStorage.getItem("gameLaunchTheme") || "dark");
 
 themeToggle?.addEventListener("click", () => {
-  const nextTheme = document.body.classList.contains("light-theme")
-    ? "dark"
-    : "light";
-
-  applyTheme(nextTheme);
+  applyTheme(
+    document.body.classList.contains("light-theme") ? "dark" : "light"
+  );
 });
 
 // Mobile sidebar
@@ -332,12 +286,43 @@ document.addEventListener("click", event => {
 
 // Footer year
 const currentYear = document.getElementById("currentYear");
-
 if (currentYear) {
   currentYear.textContent = new Date().getFullYear();
 }
 
-// Initial dashboard render
-renderGames();
-renderFeaturedGame();
-updateStatistics();
+// Load the catalogue
+async function initializeGameLaunch() {
+  try {
+    const response = await fetch(DATA_URL);
+
+    if (!response.ok) {
+      throw new Error(`Catalogue request failed: ${response.status}`);
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data.games)) {
+      throw new Error("Invalid game catalogue format");
+    }
+
+    games = data.games;
+
+    renderGames();
+    renderFeaturedGame();
+    updateStatistics();
+
+  } catch (error) {
+    console.error("Game Launch catalogue error:", error);
+
+    if (gameGrid) {
+      gameGrid.innerHTML = `
+        <div class="empty-state">
+          Unable to load the game catalogue.
+          Please check the data file and try again.
+        </div>
+      `;
+    }
+  }
+}
+
+initializeGameLaunch();
