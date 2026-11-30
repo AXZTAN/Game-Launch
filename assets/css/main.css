@@ -690,3 +690,135 @@ h1, h2, h3 {
     font-size: 19px;
   }
 }
+
+/* =========================================
+   SECONDARY PAGE CONSISTENCY FIX
+========================================= */
+
+/* Secondary page sidebar navigation */
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  min-height: 43px;
+  padding: 0 12px;
+  color: var(--muted);
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background .2s, color .2s;
+}
+
+.sidebar-nav a:hover {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.sidebar-nav a.active {
+  color: var(--cyan);
+  background: rgba(54, 217, 245, .10);
+}
+
+.sidebar-bottom a {
+  display: inline-block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.sidebar-bottom a:hover {
+  color: var(--cyan);
+}
+
+/* Secondary page topbar */
+
+.topbar-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar-title h1 {
+  margin-top: 3px;
+  font-size: 25px;
+  letter-spacing: -.7px;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.topbar-actions input {
+  width: min(260px, 25vw);
+  height: 40px;
+  padding: 0 11px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  font-size: 12px;
+}
+
+.topbar-actions input:focus {
+  border-color: var(--cyan);
+}
+
+.mobile-menu-btn {
+  display: none;
+  width: 39px;
+  height: 39px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+/* Shorter game artwork */
+
+.game-art {
+  aspect-ratio: 16 / 7;
+}
+
+/* Consistent card appearance */
+
+.game-card {
+  height: fit-content;
+}
+
+.game-info {
+  min-height: 150px;
+}
+
+/* Responsive secondary pages */
+
+@media (max-width: 760px) {
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .topbar-title h1 {
+    font-size: 19px;
+  }
+
+  .topbar-actions input {
+    width: min(150px, 30vw);
+  }
+
+  .sidebar-nav a {
+    min-height: 43px;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar-title h1 {
+    font-size: 16px;
+  }
+
+  .topbar-actions input {
+    display: none;
+  }
+}
