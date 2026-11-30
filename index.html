@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Game Launch — Every Game. Every Launch. One Place.</title>
+  <meta name="description" content="Discover upcoming video game releases across PC, PlayStation, Xbox and Nintendo. Explore popular games, release dates and launch countdowns.">
+  <meta name="theme-color" content="#0b1020">
+
+  <link rel="icon" href="assets/images/branding/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  <div class="app-shell">
+
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="./">
+        <span class="brand-mark">GL</span>
+        <span>GAME<span class="brand-accent">LAUNCH</span></span>
+      </a>
+
+      <div class="sidebar-label">DISCOVER</div>
+      <nav class="sidebar-nav">
+        <a class="nav-link active" href="./">Overview</a>
+        <a class="nav-link" href="pages/popular.html">Popular Releases</a>
+        <a class="nav-link" href="pages/upcoming.html">Upcoming Games</a>
+        <a class="nav-link" href="pages/calendar.html">Release Calendar</a>
+      </nav>
+
+      <div class="sidebar-label">YOUR LIBRARY</div>
+      <nav class="sidebar-nav">
+        <a class="nav-link" href="pages/watchlist.html">My Watchlist</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a class="nav-link" href="pages/about.html">About Game Launch</a>
+        <span class="sidebar-version">Independent gaming release tracker</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menuButton" aria-label="Toggle menu">☰</button>
+
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="globalSearch" type="search" placeholder="Search games, genres, platforms...">
+          <kbd>SEARCH</kbd>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="icon-button" id="themeToggle" aria-label="Switch theme">☀</button>
+        </div>
+      </header>
+
+      <div class="page-content">
+
+        <section class="welcome-section">
+          <div>
+            <div class="eyebrow">YOUR GAMING RELEASE HUB</div>
+            <h1>Discover What's <span class="gradient-text">Launching Next.</span></h1>
+            <p>Every game. Every platform. Every launch. All in one place.</p>
+          </div>
+        </section>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <span class="stat-label">TRACKED GAMES</span>
+            <strong id="totalGames">—</strong>
+            <span class="stat-note">In our catalogue</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">UPCOMING</span>
+            <strong id="upcomingGames">—</strong>
+            <span class="stat-note">Awaiting release</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">RELEASING THIS MONTH</span>
+            <strong id="monthlyGames">—</strong>
+            <span class="stat-note">Scheduled launches</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">YOUR WATCHLIST</span>
+            <strong id="watchlistCount">0</strong>
+            <span class="stat-note">Saved games</span>
+          </article>
+        </section>
+
+        <section class="featured-section">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">SPOTLIGHT</span>
+              <h2>Featured Game</h2>
+            </div>
+          </div>
+          <div class="featured-card" id="featuredGame">
+            <div>
+              <span class="featured-tag">FEATURED RELEASE</span>
+              <h2>Discover upcoming games</h2>
+              <p>Our featured game will appear here as the catalogue grows.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="games-section">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">WHAT'S COMING</span>
+              <h2>Upcoming Releases</h2>
+            </div>
+            <a href="pages/upcoming.html" class="text-link">Explore all →</a>
+          </div>
+
+          <div class="filter-bar">
+            <input id="gameSearch" type="search" placeholder="Find a game...">
+
+            <select id="platformFilter" aria-label="Filter by platform">
+              <option value="all">All Platforms</option>
+              <option value="PC">PC</option>
+              <option value="PlayStation 5">PlayStation 5</option>
+              <option value="Xbox Series X|S">Xbox Series X|S</option>
+              <option value="Nintendo Switch">Nintendo Switch</option>
+            </select>
+
+            <select id="sortFilter" aria-label="Sort games">
+              <option value="popular">Most Popular</option>
+              <option value="date">Release Date</option>
+              <option value="name">Alphabetical</option>
+            </select>
+          </div>
+
+          <div class="game-grid" id="gameGrid">
+            <div class="loading-state">Loading game catalogue...</div>
+          </div>
+
+          <p class="data-notice" id="dataNotice">
+            Preview catalogue. Release information will be connected to verified data sources.
+          </p>
+        </section>
+
+        <section class="section-bottom">
+          <div>
+            <span class="eyebrow">NEVER MISS A LAUNCH</span>
+            <h2>Your next favourite game is waiting.</h2>
+            <p>Save upcoming releases and keep track of launch dates.</p>
+          </div>
+          <a href="pages/watchlist.html" class="primary-button">View Watchlist</a>
+        </section>
+
+        <footer class="footer">
+          <span>© <span id="currentYear"></span> Game Launch</span>
+          <div>
+            <a href="pages/about.html">About</a>
+            <a href="pages/sources.html">Data Sources</a>
+            <a href="pages/privacy.html">Privacy</a>
+            <a href="pages/terms.html">Terms</a>
+          </div>
+          <span class="footer-note">An independent, unofficial project.</span>
+        </footer>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
