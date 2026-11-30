@@ -4,57 +4,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Popular Releases | Game Launch</title>
-  <meta name="description" content="Explore popular and anticipated upcoming video game releases.">
+  <meta name="description" content="Discover the most anticipated upcoming PC and console games.">
+  <title>Popular Upcoming Games | Game Launch</title>
+  <link rel="icon" href="../assets/images/branding/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/main.css">
   <link rel="stylesheet" href="../assets/css/pages.css">
 </head>
-<body>
+<body data-page="popular">
   <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <a class="brand" href="../">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html">
         <span class="brand-mark">GL</span>
-        <span>GAME<span class="brand-accent">LAUNCH</span></span>
+        <span>GAME LAUNCH</span>
       </a>
-      <div class="sidebar-label">DISCOVER</div>
+
       <nav class="sidebar-nav">
-        <a class="nav-link" href="../">Overview</a>
-        <a class="nav-link active" href="popular.html">Popular Releases</a>
-        <a class="nav-link" href="upcoming.html">Upcoming Games</a>
-        <a class="nav-link" href="calendar.html">Release Calendar</a>
+        <a href="../index.html">Overview</a>
+        <a href="upcoming.html">Upcoming Games</a>
+        <a class="active" href="popular.html">Popular Upcoming</a>
+        <a href="calendar.html">Release Calendar</a>
+        <a href="watchlist.html">My Watchlist</a>
       </nav>
-      <div class="sidebar-label">YOUR LIBRARY</div>
-      <nav class="sidebar-nav">
-        <a class="nav-link" href="watchlist.html">My Watchlist</a>
-      </nav>
+
       <div class="sidebar-bottom">
-        <a class="nav-link" href="about.html">About Game Launch</a>
+        <a href="about.html">About Game Launch</a>
       </div>
     </aside>
 
     <main class="main-content">
       <header class="topbar">
-        <button class="icon-button menu-button" id="menuButton">☰</button>
-        <div class="search-box">
-          <span>⌕</span>
-          <input id="globalSearch" type="search" placeholder="Search games...">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">☰</button>
+
+        <div class="topbar-title">
+          <span class="eyebrow">COMMUNITY INTEREST</span>
+          <h1>Popular Upcoming</h1>
         </div>
-        <button class="icon-button" id="themeToggle">☀</button>
+
+        <div class="topbar-actions">
+          <input type="search" id="globalSearch" placeholder="Search games..." aria-label="Search games">
+          <button id="themeToggle" class="icon-button" aria-label="Toggle theme">◐</button>
+        </div>
       </header>
 
-      <div class="content-page">
-        <a href="../" class="page-back">← Back to Overview</a>
-        <div class="page-intro">
-          <span class="eyebrow">COMMUNITY INTEREST</span>
-          <h1>Popular <span class="gradient-text">Releases.</span></h1>
-          <p>Discover upcoming games ranked using measurable popularity and anticipation signals. Verified rankings will appear when our data integrations are ready.</p>
+      <section class="page-intro">
+        <p>Discover upcoming games attracting attention across the gaming world.</p>
+        <p class="muted">Popularity rankings will use a hybrid scoring system combining IGDB popularity and other measurable signals. Rankings will appear when verified data is available.</p>
+      </section>
+
+      <section class="content-panel">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">ANTICIPATION RANKINGS</span>
+            <h2>Most anticipated games</h2>
+          </div>
         </div>
-        <div class="page-empty">
-          Popularity rankings are not available yet. We're preparing the data sources.
+
+        <div class="filter-row">
+          <select id="platformFilter" aria-label="Filter by platform">
+            <option value="all">All platforms</option>
+            <option value="PC">PC</option>
+            <option value="PlayStation 5">PlayStation 5</option>
+            <option value="Xbox Series X|S">Xbox Series X|S</option>
+            <option value="Nintendo Switch">Nintendo Switch</option>
+          </select>
+
+          <select id="sortSelect" aria-label="Sort games">
+            <option value="popular">Popularity</option>
+            <option value="date">Release date</option>
+            <option value="title">Alphabetical</option>
+          </select>
         </div>
-      </div>
+
+        <div id="gameGrid" class="game-grid"></div>
+        <p id="emptyState" class="empty-state" hidden>No matching games found.</p>
+      </section>
     </main>
   </div>
+
   <script src="../assets/js/app.js"></script>
 </body>
 </html>
