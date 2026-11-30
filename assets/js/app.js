@@ -1,5 +1,7 @@
 
-const DATA_URL = "data/games.json";
+const DATA_URL = window.location.pathname.includes("/pages/")
+  ? "../data/games.json"
+  : "data/games.json";
 
 let games = [];
 let watchlist = JSON.parse(
