@@ -4,48 +4,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore upcoming PC and console game releases on Game Launch.">
   <title>Upcoming Games | Game Launch</title>
-  <meta name="description" content="Browse upcoming video game releases across gaming platforms.">
+  <link rel="icon" href="../assets/images/branding/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/main.css">
   <link rel="stylesheet" href="../assets/css/pages.css">
 </head>
-<body>
+<body data-page="upcoming">
   <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <a class="brand" href="../"><span class="brand-mark">GL</span><span>GAME<span class="brand-accent">LAUNCH</span></span></a>
-      <div class="sidebar-label">DISCOVER</div>
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">GL</span><span>GAME LAUNCH</span></a>
       <nav class="sidebar-nav">
-        <a class="nav-link" href="../">Overview</a>
-        <a class="nav-link" href="popular.html">Popular Releases</a>
-        <a class="nav-link active" href="upcoming.html">Upcoming Games</a>
-        <a class="nav-link" href="calendar.html">Release Calendar</a>
+        <a href="../index.html">Overview</a>
+        <a class="active" href="upcoming.html">Upcoming Games</a>
+        <a href="popular.html">Popular Upcoming</a>
+        <a href="calendar.html">Release Calendar</a>
+        <a href="watchlist.html">My Watchlist</a>
       </nav>
-      <div class="sidebar-label">YOUR LIBRARY</div>
-      <nav class="sidebar-nav"><a class="nav-link" href="watchlist.html">My Watchlist</a></nav>
-      <div class="sidebar-bottom"><a class="nav-link" href="about.html">About Game Launch</a></div>
+      <div class="sidebar-bottom"><a href="about.html">About Game Launch</a></div>
     </aside>
-
     <main class="main-content">
       <header class="topbar">
-        <button class="icon-button menu-button" id="menuButton">☰</button>
-        <div class="search-box">
-          <span>⌕</span>
-          <input id="globalSearch" type="search" placeholder="Search games...">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">☰</button>
+        <div class="topbar-title"><span class="eyebrow">DISCOVER</span><h1>Upcoming Games</h1></div>
+        <div class="topbar-actions">
+          <input type="search" id="globalSearch" placeholder="Search games..." aria-label="Search games">
+          <button id="themeToggle" class="icon-button" aria-label="Toggle theme">◐</button>
         </div>
-        <button class="icon-button" id="themeToggle">☀</button>
       </header>
-
-      <div class="content-page">
-        <a href="../" class="page-back">← Back to Overview</a>
-        <div class="page-intro">
-          <span class="eyebrow">THE NEXT BIG THING</span>
-          <h1>Upcoming <span class="gradient-text">Games.</span></h1>
-          <p>Explore games scheduled to launch across PC, PlayStation, Xbox, Nintendo and more.</p>
+      <section class="page-intro">
+        <p>Explore games scheduled for release across PC and console platforms.</p>
+      </section>
+      <section class="content-panel">
+        <div class="section-heading"><div><span class="eyebrow">RELEASE TRACKER</span><h2>All upcoming releases</h2></div></div>
+        <div class="filter-row">
+          <select id="platformFilter" aria-label="Filter by platform">
+            <option value="all">All platforms</option>
+            <option value="PC">PC</option>
+            <option value="PlayStation 5">PlayStation 5</option>
+            <option value="Xbox Series X|S">Xbox Series X|S</option>
+            <option value="Nintendo Switch">Nintendo Switch</option>
+          </select>
+          <select id="sortSelect" aria-label="Sort games">
+            <option value="date">Release date</option>
+            <option value="popular">Popularity</option>
+            <option value="title">Alphabetical</option>
+          </select>
         </div>
-        <div class="page-empty">
-          The full upcoming games catalogue will appear here after catalogue integration.
-        </div>
-      </div>
+        <div id="gameGrid" class="game-grid"></div>
+        <p id="emptyState" class="empty-state" hidden>No matching games found.</p>
+      </section>
     </main>
   </div>
   <script src="../assets/js/app.js"></script>
