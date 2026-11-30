@@ -10,8 +10,8 @@
     {
       "id": "gta-6",
       "title": "Grand Theft Auto VI",
-      "release_date": "2026-11-19",
-      "release_date_status": "unverified",
+      "release_date": null,
+      "release_date_status": "unverified"
       "platforms": ["PlayStation 5", "Xbox Series X|S"],
       "genre": ["Action", "Open World"],
       "release_type": "AAA",
