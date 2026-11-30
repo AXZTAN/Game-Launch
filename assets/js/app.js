@@ -4,15 +4,31 @@ const DATA_URL = window.location.pathname.includes("/pages/")
   : "data/games.json";
 
 let games = [];
-let watchlist = JSON.parse(
-  localStorage.getItem("gameLaunchWatchlist") || "[]"
-);
+
+function loadWatchlist() {
+  try {
+    const stored = JSON.parse(
+      localStorage.getItem("gameLaunchWatchlist") || "[]"
+    );
+    return Array.isArray(stored) ? stored : [];
+  } catch {
+    return [];
+  }
+}
+
+let watchlist = loadWatchlist();
+
+const page = document.body.dataset.page || "home";
 
 const gameGrid = document.getElementById("gameGrid");
 const gameSearch = document.getElementById("gameSearch");
 const globalSearch = document.getElementById("globalSearch");
 const platformFilter = document.getElementById("platformFilter");
-const sortFilter = document.getElementById("sortFilter");
+const sortFilter =
+  document.getElementById("sortFilter") ||
+  document.getElementById("sortSelect");
+
+const emptyState = document.getElementById("emptyState");
 
 function escapeHTML(value = "") {
   return String(value).replace(/[&<>"']/g, char => ({
@@ -40,11 +56,16 @@ function formatDate(dateString) {
   });
 }
 
-function getFilteredGames() {
-  const searchTerm = (
-    gameSearch?.value || globalSearch?.value || ""
+function getSearchTerm() {
+  return (
+    globalSearch?.value ||
+    gameSearch?.value ||
+    ""
   ).trim().toLowerCase();
+}
 
+function getFilteredGames() {
+  const searchTerm = getSearchTerm();
   const selectedPlatform = platformFilter?.value || "all";
   const sorting = sortFilter?.value || "popular";
 
@@ -62,21 +83,38 @@ function getFilteredGames() {
       selectedPlatform === "all" ||
       (game.platforms || []).includes(selectedPlatform);
 
-    return matchesSearch && matchesPlatform;
+    const isNotReleased = game.status !== "released";
+
+    const matchesPage =
+      page === "watchlist"
+        ? watchlist.includes(game.id)
+        : isNotReleased;
+
+    return matchesSearch && matchesPlatform && matchesPage;
   });
 
   if (sorting === "popular") {
-    filtered.sort((a, b) =>
-      (b.popularity_score ?? -1) - (a.popularity_score ?? -1)
-    );
+    filtered.sort((a, b) => {
+      const scoreA = Number.isFinite(a.popularity_score)
+        ? a.popularity_score
+        : -1;
+
+      const scoreB = Number.isFinite(b.popularity_score)
+        ? b.popularity_score
+        : -1;
+
+      return scoreB - scoreA;
+    });
   } else if (sorting === "date") {
     filtered.sort((a, b) => {
       if (!a.release_date) return 1;
       if (!b.release_date) return -1;
       return a.release_date.localeCompare(b.release_date);
     });
-  } else if (sorting === "name") {
-    filtered.sort((a, b) => a.title.localeCompare(b.title));
+  } else if (sorting === "title" || sorting === "name") {
+    filtered.sort((a, b) =>
+      a.title.localeCompare(b.title)
+    );
   }
 
   return filtered;
@@ -88,25 +126,55 @@ function renderGames() {
   const filteredGames = getFilteredGames();
 
   if (filteredGames.length === 0) {
-    gameGrid.innerHTML = `
-      <div class="empty-state">
-        No games found. Try changing your search or filters.
-      </div>
-    `;
+    gameGrid.innerHTML = "";
+
+    if (emptyState) {
+      emptyState.hidden = false;
+      emptyState.textContent =
+        page === "watchlist"
+          ? "Your watchlist is empty. Explore upcoming games and save the ones you're interested in."
+          : "No matching games found. Try changing your search or filters.";
+    } else {
+      gameGrid.innerHTML = `
+        <div class="empty-state">
+          No matching games found. Try changing your search or filters.
+        </div>
+      `;
+    }
+
     return;
+  }
+
+  if (emptyState) {
+    emptyState.hidden = true;
   }
 
   gameGrid.innerHTML = filteredGames.map(game => {
     const saved = watchlist.includes(game.id);
     const title = escapeHTML(game.title);
-    const image = game.cover_image;
     const genres = (game.genre || []).map(escapeHTML).join(" · ");
     const platforms = (game.platforms || []).map(escapeHTML).join(" · ");
     const releaseType = escapeHTML(game.release_type || "Game");
 
-    const art = image
-      ? `<img src="${escapeHTML(image)}" alt="${title}" loading="lazy">`
+    const imageURL = typeof game.cover_image === "string"
+      ? game.cover_image
+      : "";
+
+    const safeImageURL = /^https?:\/\//i.test(imageURL)
+      ? escapeHTML(imageURL)
+      : "";
+
+    const art = safeImageURL
+      ? `<img src="${safeImageURL}" alt="${title}" loading="lazy">`
       : `<span class="game-art-placeholder">${title.substring(0, 2).toUpperCase()}</span>`;
+
+    const score = Number.isFinite(game.popularity_score)
+      ? `Popularity: ${escapeHTML(game.popularity_score)}`
+      : "Not yet ranked";
+
+    const statusLabel = game.status === "released"
+      ? "Released"
+      : "Upcoming";
 
     return `
       <article class="game-card">
@@ -114,7 +182,7 @@ function renderGames() {
 
         <div class="game-info">
           <div class="game-meta">
-            <span class="game-tag upcoming">Upcoming</span>
+            <span class="game-tag upcoming">${statusLabel}</span>
             <span class="game-tag">${releaseType}</span>
             <span class="game-tag">${genres || "Genre TBA"}</span>
           </div>
@@ -133,15 +201,12 @@ function renderGames() {
             <button
               class="watch-button ${saved ? "saved" : ""}"
               data-watch="${escapeHTML(game.id)}"
+              aria-label="${saved ? "Remove from" : "Add to"} watchlist: ${title}"
             >
               ${saved ? "✓ Saved" : "+ Watchlist"}
             </button>
 
-            <span class="game-score">
-              ${game.popularity_score == null
-                ? "Not yet ranked"
-                : "Popularity: " + escapeHTML(game.popularity_score)}
-            </span>
+            <span class="game-score">${score}</span>
           </div>
         </div>
       </article>
@@ -158,8 +223,7 @@ function updateStatistics() {
   const now = new Date();
 
   const upcomingGames = games.filter(game =>
-    game.status === "upcoming" ||
-    game.status === "preview"
+    game.status !== "released"
   );
 
   const monthlyGames = games.filter(game => {
@@ -168,6 +232,7 @@ function updateStatistics() {
     const date = new Date(game.release_date + "T12:00:00");
 
     return (
+      !Number.isNaN(date.getTime()) &&
       date.getFullYear() === now.getFullYear() &&
       date.getMonth() === now.getMonth()
     );
@@ -185,12 +250,22 @@ function renderFeaturedGame() {
 
   const game = [...games]
     .filter(item => item.status !== "released")
-    .sort((a, b) =>
-      (b.popularity_score ?? -1) - (a.popularity_score ?? -1)
-    )[0];
+    .sort((a, b) => {
+      const scoreA = Number.isFinite(a.popularity_score)
+        ? a.popularity_score
+        : -1;
+
+      const scoreB = Number.isFinite(b.popularity_score)
+        ? b.popularity_score
+        : -1;
+
+      return scoreB - scoreA;
+    })[0];
 
   if (!game) {
-    featured.innerHTML = "<div><h2>No featured game available</h2></div>";
+    featured.innerHTML = `
+      <div><h2>No featured game available</h2></div>
+    `;
     return;
   }
 
@@ -239,7 +314,10 @@ gameGrid?.addEventListener("click", event => {
 gameSearch?.addEventListener("input", renderGames);
 
 globalSearch?.addEventListener("input", () => {
-  if (gameSearch) gameSearch.value = globalSearch.value;
+  if (gameSearch) {
+    gameSearch.value = globalSearch.value;
+  }
+
   renderGames();
 });
 
@@ -250,26 +328,39 @@ sortFilter?.addEventListener("change", renderGames);
 const themeToggle = document.getElementById("themeToggle");
 
 function applyTheme(theme) {
-  document.body.classList.toggle("light-theme", theme === "light");
+  document.body.classList.toggle(
+    "light-theme",
+    theme === "light"
+  );
 
   if (themeToggle) {
-    themeToggle.textContent = theme === "light" ? "☾" : "☀";
+    themeToggle.textContent =
+      theme === "light" ? "☾" : "☀";
   }
 
   localStorage.setItem("gameLaunchTheme", theme);
 }
 
-applyTheme(localStorage.getItem("gameLaunchTheme") || "dark");
+applyTheme(
+  localStorage.getItem("gameLaunchTheme") || "dark"
+);
 
 themeToggle?.addEventListener("click", () => {
   applyTheme(
-    document.body.classList.contains("light-theme") ? "dark" : "light"
+    document.body.classList.contains("light-theme")
+      ? "dark"
+      : "light"
   );
 });
 
 // Mobile sidebar
-const sidebar = document.getElementById("sidebar");
-const menuButton = document.getElementById("menuButton");
+const sidebar =
+  document.getElementById("sidebar") ||
+  document.querySelector(".sidebar");
+
+const menuButton =
+  document.getElementById("menuButton") ||
+  document.getElementById("mobileMenuBtn");
 
 menuButton?.addEventListener("click", () => {
   sidebar?.classList.toggle("open");
@@ -288,17 +379,20 @@ document.addEventListener("click", event => {
 
 // Footer year
 const currentYear = document.getElementById("currentYear");
+
 if (currentYear) {
   currentYear.textContent = new Date().getFullYear();
 }
 
-// Load the catalogue
+// Load catalogue
 async function initializeGameLaunch() {
   try {
     const response = await fetch(DATA_URL);
 
     if (!response.ok) {
-      throw new Error(`Catalogue request failed: ${response.status}`);
+      throw new Error(
+        `Catalogue request failed: ${response.status}`
+      );
     }
 
     const data = await response.json();
