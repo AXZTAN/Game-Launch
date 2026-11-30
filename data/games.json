@@ -1,0 +1,107 @@
+
+{
+  "metadata": {
+    "project": "Game Launch",
+    "data_type": "preview",
+    "last_updated": null,
+    "notice": "Demonstration records only. Release dates and popularity values are not verified."
+  },
+  "games": [
+    {
+      "id": "gta-6",
+      "title": "Grand Theft Auto VI",
+      "release_date": "2026-11-19",
+      "release_date_status": "unverified",
+      "platforms": ["PlayStation 5", "Xbox Series X|S"],
+      "genre": ["Action", "Open World"],
+      "release_type": "AAA",
+      "developer": "Rockstar Games",
+      "publisher": "Rockstar Games",
+      "popularity_score": null,
+      "description": "Preview catalogue entry. Awaiting verified data.",
+      "cover_image": null,
+      "store_links": [],
+      "status": "preview"
+    },
+    {
+      "id": "marvel-wolverine",
+      "title": "Marvel's Wolverine",
+      "release_date": null,
+      "release_date_status": "unconfirmed",
+      "platforms": ["PlayStation 5"],
+      "genre": ["Action", "Adventure"],
+      "release_type": "AAA",
+      "developer": "Insomniac Games",
+      "publisher": "Sony Interactive Entertainment",
+      "popularity_score": null,
+      "description": "Preview catalogue entry. Awaiting verified data.",
+      "cover_image": null,
+      "store_links": [],
+      "status": "preview"
+    },
+    {
+      "id": "fable",
+      "title": "Fable",
+      "release_date": null,
+      "release_date_status": "unconfirmed",
+      "platforms": ["PC", "Xbox Series X|S"],
+      "genre": ["RPG", "Adventure"],
+      "release_type": "AAA",
+      "developer": "Playground Games",
+      "publisher": "Xbox Game Studios",
+      "popularity_score": null,
+      "description": "Preview catalogue entry. Awaiting verified data.",
+      "cover_image": null,
+      "store_links": [],
+      "status": "preview"
+    },
+    {
+      "id": "control-resonant",
+      "title": "Control Resonant",
+      "release_date": null,
+      "release_date_status": "unconfirmed",
+      "platforms": ["PC", "PlayStation 5", "Xbox Series X|S"],
+      "genre": ["Action", "Adventure"],
+      "release_type": "AAA",
+      "developer": "Remedy Entertainment",
+      "publisher": "Remedy Entertainment",
+      "popularity_score": null,
+      "description": "Preview catalogue entry. Awaiting verified data.",
+      "cover_image": null,
+      "store_links": [],
+      "status": "preview"
+    },
+    {
+      "id": "pragmata",
+      "title": "PRAGMATA",
+      "release_date": null,
+      "release_date_status": "unconfirmed",
+      "platforms": ["PC", "PlayStation 5", "Xbox Series X|S"],
+      "genre": ["Action", "Adventure"],
+      "release_type": "AAA",
+      "developer": "Capcom",
+      "publisher": "Capcom",
+      "popularity_score": null,
+      "description": "Preview catalogue entry. Awaiting verified data.",
+      "cover_image": null,
+      "store_links": [],
+      "status": "preview"
+    },
+    {
+      "id": "light-no-fire",
+      "title": "Light No Fire",
+      "release_date": null,
+      "release_date_status": "unconfirmed",
+      "platforms": ["PC"],
+      "genre": ["Adventure", "Survival"],
+      "release_type": "Indie",
+      "developer": "Hello Games",
+      "publisher": "Hello Games",
+      "popularity_score": null,
+      "description": "Preview catalogue entry. Awaiting verified data.",
+      "cover_image": null,
+      "store_links": [],
+      "status": "preview"
+    }
+  ]
+}
