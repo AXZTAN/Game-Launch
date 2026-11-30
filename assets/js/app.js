@@ -421,4 +421,230 @@ async function initializeGameLaunch() {
   }
 }
 
+
+// Release Calendar
+let calendarDate = new Date();
+calendarDate.setDate(1);
+
+const calendarGrid = document.getElementById("calendarGrid");
+const calendarList = document.getElementById("calendarList");
+const calendarMonth = document.getElementById("calendarMonth");
+
+function getCalendarReleases() {
+  return games.filter(game => {
+    const dateStatus = game.release_date_status;
+
+    return (
+      game.status !== "released" &&
+      game.release_date &&
+      (dateStatus === "confirmed" || dateStatus === "estimated")
+    );
+  });
+}
+
+function renderCalendar() {
+  if (!calendarGrid) return;
+
+  const year = calendarDate.getFullYear();
+  const month = calendarDate.getMonth();
+
+  const monthName = calendarDate.toLocaleDateString(undefined, {
+    month: "long",
+    year: "numeric"
+  });
+
+  if (calendarMonth) {
+    calendarMonth.textContent = monthName;
+  }
+
+  const firstDay = new Date(year, month, 1);
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+
+  // Convert Sunday-first JavaScript numbering to Monday-first.
+  const startingOffset = (firstDay.getDay() + 6) % 7;
+
+  const releases = getCalendarReleases();
+
+  const releasesByDate = {};
+
+  releases.forEach(game => {
+    const date = game.release_date;
+
+    if (!releasesByDate[date]) {
+      releasesByDate[date] = [];
+    }
+
+    releasesByDate[date].push(game);
+  });
+
+  const weekdays = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+
+  let html = weekdays.map(day => `
+    <div class="calendar-weekday">${day}</div>
+  `).join("");
+
+  for (let i = 0; i < startingOffset; i++) {
+    html += `<div class="calendar-day calendar-empty"></div>`;
+  }
+
+  for (let day = 1; day <= daysInMonth; day++) {
+    const dateString = [
+      year,
+      String(month + 1).padStart(2, "0"),
+      String(day).padStart(2, "0")
+    ].join("-");
+
+    const dayReleases = releasesByDate[dateString] || [];
+
+    const today = new Date();
+    const isToday =
+      today.getFullYear() === year &&
+      today.getMonth() === month &&
+      today.getDate() === day;
+
+    const releaseMarkup = dayReleases.slice(0, 2).map(game => {
+      const type = game.release_date_status;
+
+      return `
+        <div class="calendar-game ${type}"
+             title="${escapeHTML(game.title)}">
+          ${escapeHTML(game.title)}
+        </div>
+      `;
+    }).join("");
+
+    const extraCount = dayReleases.length > 2
+      ? `<span class="calendar-more">+${dayReleases.length - 2} more</span>`
+      : "";
+
+    html += `
+      <div class="calendar-day ${isToday ? "today" : ""}">
+        <span class="calendar-day-number">${day}</span>
+        <div class="calendar-day-releases">
+          ${releaseMarkup}
+          ${extraCount}
+        </div>
+      </div>
+    `;
+  }
+
+  const totalCells = startingOffset + daysInMonth;
+  const remainingCells = (7 - (totalCells % 7)) % 7;
+
+  for (let i = 0; i < remainingCells; i++) {
+    html += `<div class="calendar-day calendar-empty"></div>`;
+  }
+
+  calendarGrid.innerHTML = html;
+
+  renderCalendarList(releases, year, month);
+}
+
+function renderCalendarList(releases, year, month) {
+  if (!calendarList) return;
+
+  const monthlyReleases = releases
+    .filter(game => {
+      const parts = game.release_date.split("-").map(Number);
+
+      return parts[0] === year && parts[1] === month + 1;
+    })
+    .sort((a, b) =>
+      a.release_date.localeCompare(b.release_date)
+    );
+
+  if (monthlyReleases.length === 0) {
+    calendarList.innerHTML = `
+      <p class="empty-state">
+        No confirmed or estimated releases available for this month.
+      </p>
+    `;
+    return;
+  }
+
+  calendarList.innerHTML = monthlyReleases.map(game => `
+    <article class="calendar-release-item">
+      <div class="calendar-release-date">
+        <strong>${Number(game.release_date.split("-")[2])}</strong>
+        <span>${escapeHTML(
+          new Date(game.release_date + "T12:00:00")
+            .toLocaleDateString(undefined, { month: "short" })
+        )}</span>
+      </div>
+
+      <div class="calendar-release-info">
+        <h3>${escapeHTML(game.title)}</h3>
+        <p>${(game.platforms || []).map(escapeHTML).join(" · ") || "Platforms TBA"}</p>
+      </div>
+
+      <span class="calendar-status ${game.release_date_status}">
+        ${game.release_date_status === "confirmed"
+          ? "Confirmed"
+          : "Estimated"}
+      </span>
+    </article>
+  `).join("");
+}
+
+document.getElementById("prevMonth")?.addEventListener("click", () => {
+  calendarDate.setMonth(calendarDate.getMonth() - 1);
+  renderCalendar();
+});
+
+document.getElementById("nextMonth")?.addEventListener("click", () => {
+  calendarDate.setMonth(calendarDate.getMonth() + 1);
+  renderCalendar();
+});
+
+document.getElementById("todayMonth")?.addEventListener("click", () => {
+  calendarDate = new Date();
+  calendarDate.setDate(1);
+  renderCalendar();
+});
+
+// Load the catalogue
+async function initializeGameLaunch() {
+  try {
+    const response = await fetch(DATA_URL);
+
+    if (!response.ok) {
+      throw new Error(
+        `Catalogue request failed: ${response.status}`
+      );
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data.games)) {
+      throw new Error("Invalid game catalogue format");
+    }
+
+    games = data.games;
+
+    renderGames();
+    renderFeaturedGame();
+    updateStatistics();
+    renderCalendar();
+
+  } catch (error) {
+    console.error("Game Launch catalogue error:", error);
+
+    if (gameGrid) {
+      gameGrid.innerHTML = `
+        <div class="empty-state">
+          Unable to load the game catalogue.
+          Please check the data file and try again.
+        </div>
+      `;
+    }
+
+    if (calendarGrid) {
+      calendarGrid.innerHTML = `
+        <p class="empty-state">Unable to load release calendar data.</p>
+      `;
+    }
+  }
+}
+
 initializeGameLaunch();
+
