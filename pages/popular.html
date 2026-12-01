@@ -4,14 +4,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Discover the most anticipated upcoming PC and console games.">
-  <title>Popular Upcoming Games | Game Launch</title>
+  <meta name="description" content="Discover the most popular upcoming video games on Game Launch.">
+  <title>Popular Upcoming | Game Launch</title>
+
   <link rel="icon" href="../assets/images/branding/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/main.css">
   <link rel="stylesheet" href="../assets/css/pages.css">
 </head>
+
 <body data-page="popular">
+
   <div class="app-shell">
+
     <aside class="sidebar">
       <a class="brand" href="../index.html">
         <span class="brand-mark">GL</span>
@@ -32,55 +36,92 @@
     </aside>
 
     <main class="main-content">
+
       <header class="topbar">
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">☰</button>
+
+        <button
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Open menu">
+          ☰
+        </button>
 
         <div class="topbar-title">
-          <span class="eyebrow">COMMUNITY INTEREST</span>
+          <span class="eyebrow">TRENDING RELEASES</span>
           <h1>Popular Upcoming</h1>
         </div>
 
         <div class="topbar-actions">
-          <input type="search" id="globalSearch" placeholder="Search games..." aria-label="Search games">
-          <button id="themeToggle" class="icon-button" aria-label="Toggle theme">◐</button>
+          <input
+            type="search"
+            id="globalSearch"
+            placeholder="Search games..."
+            aria-label="Search games">
+
+          <button
+            id="themeToggle"
+            class="icon-button"
+            aria-label="Toggle theme">
+            ◐
+          </button>
         </div>
+
       </header>
 
       <section class="page-intro">
-        <p>Discover upcoming games attracting attention across the gaming world.</p>
-        <p class="muted">Popularity rankings will use a hybrid scoring system combining IGDB popularity and other measurable signals. Rankings will appear when verified data is available.</p>
+        <p>
+          Discover upcoming games attracting attention across the gaming industry.
+          Explore popularity rankings and find your next anticipated release.
+        </p>
       </section>
 
       <section class="content-panel">
+
         <div class="section-heading">
           <div>
-            <span class="eyebrow">ANTICIPATION RANKINGS</span>
+            <span class="eyebrow">GAME DISCOVERY</span>
             <h2>Most anticipated games</h2>
           </div>
         </div>
 
+        <div class="popularity-explanation">
+          <div class="popularity-icon">↗</div>
+          <div>
+            <strong>How popularity works</strong>
+            <p>
+              Rankings will combine IGDB popularity data with other measurable
+              signals. Games without verified scores will remain unranked.
+            </p>
+          </div>
+        </div>
+
         <div class="filter-row">
+
           <select id="platformFilter" aria-label="Filter by platform">
-            <option value="all">All platforms</option>
+            <option value="all">All Platforms</option>
             <option value="PC">PC</option>
             <option value="PlayStation 5">PlayStation 5</option>
             <option value="Xbox Series X|S">Xbox Series X|S</option>
-            <option value="Nintendo Switch">Nintendo Switch</option>
+            <option value="Nintendo Switch 2">Nintendo Switch 2</option>
           </select>
 
-          <select id="sortSelect" aria-label="Sort games">
-            <option value="popular">Popularity</option>
-            <option value="date">Release date</option>
-            <option value="title">Alphabetical</option>
+          <select id="sortFilter" aria-label="Sort games">
+            <option value="popular">Popularity: Highest First</option>
+            <option value="date">Release Date: Earliest First</option>
+            <option value="name">Name: A–Z</option>
           </select>
+
         </div>
 
         <div id="gameGrid" class="game-grid"></div>
-        <p id="emptyState" class="empty-state" hidden>No matching games found.</p>
+
       </section>
+
     </main>
+
   </div>
 
   <script src="../assets/js/app.js"></script>
+
 </body>
 </html>
