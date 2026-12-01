@@ -1,14 +1,16 @@
 
-name: Deploy Game Launch
+name: Update and Deploy Game Launch
 
 on:
   push:
     branches:
       - main
   workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *'
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -23,6 +25,29 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Update IGDB popularity data
+        env:
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+        run: python scripts/update_games.py
+
+      - name: Save updated game data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/games.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update game popularity data"
+            git push
+          else
+            echo "No game data changes to commit."
+          fi
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
