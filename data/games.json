@@ -1,107 +1,194 @@
-
 {
   "metadata": {
     "project": "Game Launch",
     "data_type": "preview",
-    "last_updated": null,
-    "notice": "Demonstration records only. Release dates and popularity values are not verified."
+    "last_updated": "2026-12-01T09:55:17.608938+00:00",
+    "notice": "Demonstration records only. Release dates and popularity values are not verified.",
+    "popularity_source": "IGDB PopScore",
+    "popularity_method": "Weighted normalized popularity signals"
   },
   "games": [
     {
       "id": "gta-6",
       "title": "Grand Theft Auto VI",
-     "release_date": null,
-"release_date_status": "unverified",
-"platforms": ["PlayStation 5", "Xbox Series X|S"],
-      "genre": ["Action", "Open World"],
+      "release_date": null,
+      "release_date_status": "unverified",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "genre": [
+        "Action",
+        "Open World"
+      ],
       "release_type": "AAA",
       "developer": "Rockstar Games",
       "publisher": "Rockstar Games",
-      "popularity_score": null,
+      "popularity_score": 90.6,
       "description": "Preview catalogue entry. Awaiting verified data.",
       "cover_image": null,
       "store_links": [],
-      "status": "preview"
+      "status": "preview",
+      "igdb_id": 52189,
+      "popularity_signals": {
+        "igdb_visits": 0.023106830432093,
+        "igdb_want_to_play": 0.002081396388583
+      },
+      "popularity_signal_count": 2,
+      "popularity_status": "ranked",
+      "popularity_rank": 1
     },
     {
       "id": "marvel-wolverine",
       "title": "Marvel's Wolverine",
       "release_date": null,
       "release_date_status": "unconfirmed",
-      "platforms": ["PlayStation 5"],
-      "genre": ["Action", "Adventure"],
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
       "release_type": "AAA",
       "developer": "Insomniac Games",
       "publisher": "Sony Interactive Entertainment",
-      "popularity_score": null,
+      "popularity_score": 59.1,
       "description": "Preview catalogue entry. Awaiting verified data.",
       "cover_image": null,
       "store_links": [],
-      "status": "preview"
+      "status": "preview",
+      "igdb_id": 168667,
+      "popularity_signals": {
+        "igdb_visits": 0.000220906600689,
+        "igdb_want_to_play": 0.000346899398097
+      },
+      "popularity_signal_count": 2,
+      "popularity_status": "ranked",
+      "popularity_rank": 2
     },
     {
       "id": "fable",
       "title": "Fable",
       "release_date": null,
       "release_date_status": "unconfirmed",
-      "platforms": ["PC", "Xbox Series X|S"],
-      "genre": ["RPG", "Adventure"],
+      "platforms": [
+        "PC",
+        "Xbox Series X|S"
+      ],
+      "genre": [
+        "RPG",
+        "Adventure"
+      ],
       "release_type": "AAA",
       "developer": "Playground Games",
       "publisher": "Xbox Game Studios",
-      "popularity_score": null,
+      "popularity_score": 9.4,
       "description": "Preview catalogue entry. Awaiting verified data.",
       "cover_image": null,
       "store_links": [],
-      "status": "preview"
+      "status": "preview",
+      "igdb_id": 521,
+      "popularity_signals": {
+        "igdb_visits": 3.8290477453e-05,
+        "igdb_want_to_play": 8.9418167833e-05
+      },
+      "popularity_signal_count": 2,
+      "popularity_status": "ranked",
+      "popularity_rank": 6
     },
     {
       "id": "control-resonant",
       "title": "Control Resonant",
       "release_date": null,
       "release_date_status": "unconfirmed",
-      "platforms": ["PC", "PlayStation 5", "Xbox Series X|S"],
-      "genre": ["Action", "Adventure"],
+      "platforms": [
+        "PC",
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
       "release_type": "AAA",
       "developer": "Remedy Entertainment",
       "publisher": "Remedy Entertainment",
-      "popularity_score": null,
+      "popularity_score": 56.1,
       "description": "Preview catalogue entry. Awaiting verified data.",
       "cover_image": null,
       "store_links": [],
-      "status": "preview"
+      "status": "preview",
+      "igdb_id": 225582,
+      "popularity_signals": {
+        "igdb_visits": 0.000153161909811,
+        "igdb_want_to_play": 0.000435240238606,
+        "steam_global_top_sellers": 0.00022921005174
+      },
+      "popularity_signal_count": 3,
+      "popularity_status": "ranked",
+      "popularity_rank": 3
     },
     {
       "id": "pragmata",
       "title": "PRAGMATA",
       "release_date": null,
       "release_date_status": "unconfirmed",
-      "platforms": ["PC", "PlayStation 5", "Xbox Series X|S"],
-      "genre": ["Action", "Adventure"],
+      "platforms": [
+        "PC",
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
       "release_type": "AAA",
       "developer": "Capcom",
       "publisher": "Capcom",
-      "popularity_score": null,
+      "popularity_score": 44.3,
       "description": "Preview catalogue entry. Awaiting verified data.",
       "cover_image": null,
       "store_links": [],
-      "status": "preview"
+      "status": "preview",
+      "igdb_id": 134612,
+      "popularity_signals": {
+        "igdb_visits": 0.000138434803099,
+        "igdb_want_to_play": 0.000627004502151,
+        "steam_global_top_sellers": 0.000212487182395
+      },
+      "popularity_signal_count": 3,
+      "popularity_status": "ranked",
+      "popularity_rank": 4
     },
     {
       "id": "light-no-fire",
       "title": "Light No Fire",
       "release_date": null,
       "release_date_status": "unconfirmed",
-      "platforms": ["PC"],
-      "genre": ["Adventure", "Survival"],
+      "platforms": [
+        "PC"
+      ],
+      "genre": [
+        "Adventure",
+        "Survival"
+      ],
       "release_type": "Indie",
       "developer": "Hello Games",
       "publisher": "Hello Games",
-      "popularity_score": null,
+      "popularity_score": 37.5,
       "description": "Preview catalogue entry. Awaiting verified data.",
       "cover_image": null,
       "store_links": [],
-      "status": "preview"
+      "status": "preview",
+      "igdb_id": 279655,
+      "popularity_signals": {
+        "igdb_want_to_play": 0.000218697446627,
+        "steam_wishlisted_upcoming": 0.000395040163901
+      },
+      "popularity_signal_count": 2,
+      "popularity_status": "ranked",
+      "popularity_rank": 5
     }
   ]
 }
