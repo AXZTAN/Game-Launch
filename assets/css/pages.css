@@ -368,3 +368,46 @@
     gap: 3px;
   }
 }
+
+/* Popular Upcoming */
+
+.popularity-explanation {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 18px;
+  margin: 20px 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.popularity-icon {
+  display: grid;
+  place-items: center;
+  min-width: 38px;
+  height: 38px;
+  color: var(--cyan);
+  background: rgba(54, 217, 245, 0.12);
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.popularity-explanation strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.popularity-explanation p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+  .popularity-explanation {
+    padding: 14px;
+  }
+}
