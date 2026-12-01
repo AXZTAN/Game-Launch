@@ -288,7 +288,6 @@ def main():
 
     data.setdefault("metadata", {})
     data["metadata"]["last_updated"] = now
-    data["metadata"]["data_type"] = "live"
     data["metadata"]["popularity_source"] = "IGDB PopScore"
     data["metadata"]["popularity_method"] = (
         "Weighted normalized popularity signals"
