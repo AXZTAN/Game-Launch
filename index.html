@@ -12,6 +12,7 @@
   <link rel="icon" href="assets/images/branding/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/main.css">
 <link rel="stylesheet" href="assets/css/cinematic.css">
+<link rel="stylesheet" href="assets/css/holographic.css">
 </head>
 
 <body><header class="launch-nav"><a class="launch-brand" href="index.html"><img src="assets/images/branding/logo.svg" alt="Game Launch"></a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Discover</a><a href="pages/popular.html">Popular</a><a href="pages/upcoming.html">Upcoming</a><a href="pages/calendar.html">Calendar</a><a href="pages/watchlist.html">Watchlist</a></nav><div class="launch-tools"><input id="globalSearch" type="search" aria-label="Search games" placeholder="Search games…"><button id="themeToggle" class="icon-button" aria-label="Toggle theme">☀</button></div><div class="scroll-progress"></div></header>
@@ -32,7 +33,25 @@
           </div>
         </section>
 
-        <section class="stats-grid">
+
+
+        <section class="featured-section">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">SPOTLIGHT</span>
+              <h2>Featured Game</h2>
+            </div>
+          </div>
+          <div class="featured-card" id="featuredGame">
+            <div>
+              <span class="featured-tag">FEATURED RELEASE</span>
+              <h2>Discover upcoming games</h2>
+              <p>Our featured game will appear here as the catalogue grows.</p>
+            </div>
+          </div>
+        </section>
+
+                <section class="stats-grid">
           <article class="stat-card">
             <span class="stat-label">TRACKED GAMES</span>
             <strong id="totalGames">—</strong>
@@ -54,23 +73,6 @@
             <span class="stat-note">Saved games</span>
           </article>
         </section>
-
-        <section class="featured-section">
-          <div class="section-heading">
-            <div>
-              <span class="eyebrow">SPOTLIGHT</span>
-              <h2>Featured Game</h2>
-            </div>
-          </div>
-          <div class="featured-card" id="featuredGame">
-            <div>
-              <span class="featured-tag">FEATURED RELEASE</span>
-              <h2>Discover upcoming games</h2>
-              <p>Our featured game will appear here as the catalogue grows.</p>
-            </div>
-          </div>
-        </section>
-
         <div id="discoveryRows"></div><section class="games-section">
           <div class="section-heading">
             <div>
@@ -132,5 +134,6 @@
   </div>
 
   <script src="assets/js/app.js"></script>
+<script src="assets/js/holographic.js"></script>
 </body>
 </html>
