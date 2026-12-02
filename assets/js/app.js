@@ -4,6 +4,18 @@ const DATA_URL = window.location.pathname.includes("/pages/")
   : "data/games.json";
 
 let games = [];
+let visibleCount = 24;
+const platformName = p => p === "PC (Microsoft Windows)" ? "PC" : p;
+function gameDate(g) {
+  if (!g.release_date) return "Release date unconfirmed";
+  if (g.release_date_precision !== "day") return g.release_date_label ? `${g.release_date_label} (approximate)` : "Release window unverified";
+  return formatDate(g.release_date) + (g.release_date_status === "confirmed" ? "" : " (unverified)");
+}
+function countdown(g) {
+ if (g.release_date_precision !== "day" || g.release_date_status !== "confirmed" || !g.release_date) return "";
+ const days = Math.ceil((new Date(g.release_date + "T00:00:00") - new Date()) / 86400000);
+ return days > 0 ? `${days} days remaining` : "";
+}
 
 function loadWatchlist() {
   try {
@@ -73,6 +85,7 @@ function getFilteredGames() {
     const searchableText = [
       game.title,
       ...(game.genre || []),
+      ...(game.platforms || []),
       game.developer,
       game.publisher
     ].join(" ").toLowerCase();
@@ -90,7 +103,7 @@ function getFilteredGames() {
         ? watchlist.includes(game.id)
         : isNotReleased;
 
-    return matchesSearch && matchesPlatform && matchesPage;
+    return matchesSearch && matchesPlatform && matchesPage && (!genreFilter || genreFilter.value === "all" || (game.genre || []).includes(genreFilter.value));
   });
 
   if (sorting === "popular") {
@@ -149,7 +162,7 @@ function renderGames() {
     emptyState.hidden = true;
   }
 
-  gameGrid.innerHTML = filteredGames.map(game => {
+  gameGrid.innerHTML = filteredGames.slice(0, visibleCount).map(game => {
     const saved = watchlist.includes(game.id);
     const title = escapeHTML(game.title);
     const genres = (game.genre || []).map(escapeHTML).join(" · ");
@@ -187,14 +200,15 @@ function renderGames() {
             <span class="game-tag">${genres || "Genre TBA"}</span>
           </div>
 
-          <h3>${title}</h3>
+          <h3><button class="detail-link" data-detail="${escapeHTML(game.id)}">${title}</button></h3>
 
           <div class="game-date">
-            ${formatDate(game.release_date)}
+            ${escapeHTML(gameDate(game))}
           </div>
 
           <div class="game-platforms">
             ${platforms || "Platforms TBA"}
+            ${saved && countdown(game) ? `<p>${countdown(game)}</p>` : ""}
           </div>
 
           <div class="game-actions">
@@ -212,6 +226,7 @@ function renderGames() {
       </article>
     `;
   }).join("");
+  if (filteredGames.length > visibleCount) gameGrid.insertAdjacentHTML("beforeend", `<button class="load-more" data-more>Show more (${visibleCount} of ${filteredGames.length})</button>`);
 }
 
 function updateStatistics() {
@@ -227,7 +242,7 @@ function updateStatistics() {
   );
 
   const monthlyGames = games.filter(game => {
-    if (!game.release_date) return false;
+    if (!game.release_date || game.release_date_precision !== "day" || game.release_date_status !== "confirmed" || game.status === "released") return false;
 
     const date = new Date(game.release_date + "T12:00:00");
 
@@ -276,7 +291,7 @@ function renderFeaturedGame() {
       <p>
         ${(game.genre || []).map(escapeHTML).join(" · ")}
         <br>
-        Release: ${formatDate(game.release_date)}
+        Release: ${escapeHTML(gameDate(game))}
         <br>
         Developer: ${escapeHTML(game.developer || "To be announced")}
       </p>
@@ -305,24 +320,29 @@ function toggleWatchlist(gameId) {
 }
 
 gameGrid?.addEventListener("click", event => {
+  if (event.target.closest("[data-more]")) { visibleCount += 24; renderGames(); return; }
+  const detail = event.target.closest("[data-detail]");
+  if (detail) { showDetails(detail.dataset.detail); return; }
   const button = event.target.closest("[data-watch]");
   if (!button) return;
 
   toggleWatchlist(button.dataset.watch);
 });
 
-gameSearch?.addEventListener("input", renderGames);
+const resetRender = () => { visibleCount = 24; renderGames(); };
+let genreFilter;
+gameSearch?.addEventListener("input", () => { if(globalSearch) globalSearch.value = gameSearch.value; resetRender(); });
 
 globalSearch?.addEventListener("input", () => {
   if (gameSearch) {
     gameSearch.value = globalSearch.value;
   }
 
-  renderGames();
+  resetRender();
 });
 
-platformFilter?.addEventListener("change", renderGames);
-sortFilter?.addEventListener("change", renderGames);
+platformFilter?.addEventListener("change", resetRender);
+sortFilter?.addEventListener("change", resetRender);
 
 // Theme switching
 const themeToggle = document.getElementById("themeToggle");
@@ -398,7 +418,7 @@ function getCalendarReleases() {
 
     return (
       game.status !== "released" &&
-      game.release_date &&
+      game.release_date && game.release_date_precision === "day" &&
       (dateStatus === "confirmed" || dateStatus === "estimated")
     );
   });
@@ -581,7 +601,16 @@ async function initializeGameLaunch() {
       throw new Error("Invalid game catalogue format");
     }
 
-    games = data.games;
+    games = data.games.map(g => ({...g, platforms: [...new Set((g.platforms || []).map(platformName))]}));
+    if (platformFilter) {
+      platformFilter.innerHTML = '<option value="all">All platforms</option>' + [...new Set(games.flatMap(g => g.platforms))].sort().map(p => `<option>${escapeHTML(p)}</option>`).join('');
+      genreFilter = document.createElement('select'); genreFilter.setAttribute('aria-label','Filter by genre');
+      genreFilter.innerHTML = '<option value="all">All genres</option>' + [...new Set(games.flatMap(g => g.genre || []))].sort().map(p => `<option>${escapeHTML(p)}</option>`).join('');
+      platformFilter.after(genreFilter); genreFilter.addEventListener('change',resetRender);
+    }
+    if (gameGrid && data.metadata?.last_updated) { const stamp = document.createElement('p'); stamp.className = 'update-stamp'; stamp.textContent = 'Catalogue updated: ' + new Date(data.metadata.last_updated).toLocaleString(); gameGrid.before(stamp); }
+    renderRecent();
+    const requested = new URLSearchParams(location.search).get('game'); if(requested) showDetails(requested);
 
     renderGames();
     renderFeaturedGame();
@@ -608,5 +637,24 @@ async function initializeGameLaunch() {
   }
 }
 
+function renderRecent() {
+  if(page !== 'home') return;
+  let recent = []; try { recent = JSON.parse(localStorage.getItem('glRecent') || '[]'); } catch {}
+  document.getElementById('recentGames')?.remove();
+  const found = recent.map(id => games.find(g => g.id === id)).filter(Boolean);
+  if (!found.length || !gameGrid) return;
+  const section = document.createElement('section'); section.id = 'recentGames'; section.className = 'recent-games';
+  section.innerHTML = '<h2>Recently viewed</h2>' + found.map(g => `<button class="detail-link" data-recent="${escapeHTML(g.id)}">${escapeHTML(g.title)}</button>`).join('');
+  gameGrid.parentElement.after(section); section.addEventListener('click', e => {const b=e.target.closest('[data-recent]'); if(b) showDetails(b.dataset.recent);});
+}
+function showDetails(id) {
+  const g = games.find(g => g.id === id); if(!g) return;
+  let recent = []; try {recent=JSON.parse(localStorage.getItem('glRecent')||'[]');} catch {}
+  localStorage.setItem('glRecent',JSON.stringify([id,...recent.filter(x=>x!==id)].slice(0,8))); renderRecent();
+  document.getElementById('gameDetails')?.remove();
+  const d = document.createElement('dialog'); d.id='gameDetails'; d.className='game-details';
+  d.innerHTML = `<button class="detail-close" aria-label="Close details">×</button><h2>${escapeHTML(g.title)}</h2><p>${escapeHTML(gameDate(g))}</p><p>${escapeHTML(g.platforms.join(' · '))}</p><p>${escapeHTML(g.developer || 'Developer TBA')} · ${escapeHTML(g.publisher || 'Publisher TBA')}</p><p>${escapeHTML(g.description || 'No description available.')}</p><button class="detail-share">Copy game link</button>`;
+  document.body.append(d); d.querySelector('.detail-close').onclick=()=>d.close(); d.querySelector('.detail-share').onclick=async e=>{const url=new URL(location.href);url.searchParams.set('game',id);try{await navigator.clipboard.writeText(url.href);e.target.textContent='Copied';}catch{e.target.textContent='Copy failed';}}; d.showModal();
+}
 initializeGameLaunch();
 

@@ -187,6 +187,8 @@ def release_status(status: Any) -> str:
     name = str(status.get("name", "")).strip().casefold()
     if any(word in name for word in ("cancel", "rumor", "rumour", "tbd", "tba")):
         return "unverified"
+    if "unconfirm" in name or "not confirmed" in name:
+        return "unverified"
     if "confirm" in name:
         return "confirmed"
     if any(word in name for word in ("estimated", "tentative")):
@@ -228,6 +230,19 @@ def fetch_upcoming_release_records(token: str) -> list[dict[str, Any]]:
     return records[:MAX_RELEASE_RECORDS]
 
 
+def date_precision(record):
+    human = str(record.get("human") or "").strip()
+    if re.fullmatch(r"[A-Za-z]{3,9} \d{1,2},? \d{4}|\d{1,2} [A-Za-z]{3,9} \d{4}|\d{4}-\d{2}-\d{2}", human):
+        return "day"
+    if re.fullmatch(r"[A-Za-z]{3,9} \d{4}", human):
+        return "month"
+    if re.fullmatch(r"Q[1-4] \d{4}", human, re.I):
+        return "quarter"
+    if re.fullmatch(r"\d{4}", human):
+        return "year"
+    return "unknown"
+
+
 def make_game_record(record: dict[str, Any]) -> dict[str, Any] | None:
     game = record.get("game")
     if not isinstance(game, dict):
@@ -267,6 +282,8 @@ def make_game_record(record: dict[str, Any]) -> dict[str, Any] | None:
         "title": title,
         "release_date": release_day,
         "release_date_status": release_status(record.get("status")),
+        "release_date_precision": date_precision(record),
+        "release_date_label": record.get("human") or "",
         "platforms": list(dict.fromkeys(platforms)),
         "genre": named_values(game.get("genres")),
         "release_type": "Game",
@@ -319,6 +336,8 @@ def merge_catalogue(records: list[dict[str, Any]],
             if fresh["release_date"] < current["release_date"]:
                 current["release_date"] = fresh["release_date"]
                 current["release_date_status"] = fresh["release_date_status"]
+                current["release_date_precision"] = fresh["release_date_precision"]
+                current["release_date_label"] = fresh["release_date_label"]
 
     added = 0
     updated = 0
@@ -335,11 +354,11 @@ def merge_catalogue(records: list[dict[str, Any]],
 
         # Keep hand-authored content; refresh factual fields when IGDB has data.
         for key in (
-            "release_date", "release_date_status", "platforms", "genre",
+            "release_date", "release_date_status", "release_date_precision", "release_date_label", "platforms", "genre",
             "developer", "publisher", "cover_image",
         ):
             value = fresh.get(key)
-            if value:
+            if value or key == "release_date_label":
                 if key == "platforms":
                     existing[key] = list(dict.fromkeys(
                         (existing.get(key) or []) + value
@@ -489,6 +508,22 @@ def main() -> None:
         f"New games: {added} | Existing games refreshed: {updated}"
     )
 
+    # Refresh missing artwork and original release information in batches.
+    ids = sorted({int(g["igdb_id"]) for g in games if g.get("igdb_id")})
+    by_id = {int(g["igdb_id"]): g for g in games if g.get("igdb_id")}
+    today = datetime.now(timezone.utc).date().isoformat()
+    for start in range(0, len(ids), 250):
+        chunk = ",".join(map(str, ids[start:start+250]))
+        for info in igdb("games", f"fields id,cover.image_id,summary,first_release_date; where id = ({chunk}); limit 500;", token):
+            g = by_id[info["id"]]
+            cover = info.get("cover") or {}
+            if isinstance(cover, dict) and cover.get("image_id"):
+                g["cover_image"] = f'https://images.igdb.com/igdb/image/upload/t_cover_big/{cover["image_id"]}.jpg'
+            if info.get("summary"):
+                g["description"] = info["summary"]
+            first = info.get("first_release_date")
+            if first and datetime.fromtimestamp(first, timezone.utc).date().isoformat() < today and g.get("release_date_precision") == "day" and g.get("release_date_status") == "confirmed" and (g.get("release_date") or "9999") < today:
+                g["status"] = "released"
     print("Calculating catalogue-relative popularity...")
     ranked, unranked = update_popularity(games, token)
 
