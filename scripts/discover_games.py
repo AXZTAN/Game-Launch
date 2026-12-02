@@ -101,11 +101,15 @@ def company_names(companies, role):
     return list(dict.fromkeys(result))
 
 
+
 def map_release_status(status):
     if not isinstance(status, dict):
-        return "unverified"
+        return "estimated"
 
-    name = status.get("name", "").lower()
+    name = status.get("name", "").strip().lower()
+
+    if any(word in name for word in ("rumored", "rumoured", "tbd", "cancelled", "canceled")):
+        return "unverified"
 
     if "confirmed" in name:
         return "confirmed"
@@ -113,7 +117,10 @@ def map_release_status(status):
     if "estimated" in name or "tentative" in name:
         return "estimated"
 
-    return "unverified"
+    # IGDB supplied a future release date, but did not
+    # explicitly identify its certainty.
+    return "estimated"
+
 
 
 def fetch_release_records(token):
