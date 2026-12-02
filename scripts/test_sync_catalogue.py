@@ -83,6 +83,11 @@ class CatalogueTests(unittest.TestCase):
         )
 
 
+
+    def test_igdb_rate_limit_retry_configuration(self):
+        self.assertGreaterEqual(sync.IGDB_MIN_INTERVAL_SECONDS, 0.4)
+        self.assertGreaterEqual(sync.MAX_HTTP_ATTEMPTS, 5)
+
     def test_existing_catalogue_uses_frontend_field_names(self):
         data_file = SCRIPT.parents[1] / "data" / "games.json"
         data = __import__("json").loads(data_file.read_text(encoding="utf-8"))

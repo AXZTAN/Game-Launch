@@ -86,3 +86,6 @@ These scores are **Game Launch's own comparison scores**, not official IGDB PopS
 ## License
 
 MIT. See [LICENSE](LICENSE).
+### IGDB rate limits
+
+The catalogue updater spaces IGDB API requests and retries temporary HTTP 429/5xx responses with backoff. The scheduled workflow is hourly; GitHub may delay scheduled runs.

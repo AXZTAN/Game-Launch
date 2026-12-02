@@ -51,6 +51,24 @@ TYPE_ALIASES = {
 }
 
 
+# IGDB enforces request-rate limits. Space out every API request and retry
+# transient rate-limit/server responses instead of failing the whole update.
+IGDB_MIN_INTERVAL_SECONDS = 0.45
+MAX_HTTP_ATTEMPTS = 6
+_last_igdb_request_at = 0.0
+
+
+def _wait_for_igdb_slot(url: str) -> None:
+    global _last_igdb_request_at
+    if "api.igdb.com" not in url:
+        return
+    now = time.monotonic()
+    wait = IGDB_MIN_INTERVAL_SECONDS - (now - _last_igdb_request_at)
+    if wait > 0:
+        time.sleep(wait)
+    _last_igdb_request_at = time.monotonic()
+
+
 def http_json(url: str, data: bytes | None = None,
               headers: dict[str, str] | None = None) -> Any:
     request = urllib.request.Request(
@@ -59,16 +77,41 @@ def http_json(url: str, data: bytes | None = None,
         headers=headers or {},
         method="POST" if data is not None else "GET",
     )
-    try:
-        with urllib.request.urlopen(request, timeout=60) as response:
-            return json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(
-            f"API request failed ({exc.code}): {detail[:600]}"
-        ) from exc
-    except urllib.error.URLError as exc:
-        raise RuntimeError(f"Network request failed: {exc}") from exc
+    for attempt in range(MAX_HTTP_ATTEMPTS):
+        _wait_for_igdb_slot(url)
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")
+            retryable = exc.code == 429 or exc.code in (500, 502, 503, 504)
+            if retryable and attempt < MAX_HTTP_ATTEMPTS - 1:
+                retry_after = exc.headers.get("Retry-After")
+                try:
+                    delay = float(retry_after) if retry_after else 2 ** (attempt + 1)
+                except (TypeError, ValueError):
+                    delay = 2 ** (attempt + 1)
+                delay = min(max(delay, 1.0), 60.0)
+                print(
+                    f"API returned HTTP {exc.code}; retrying in "
+                    f"{delay:.1f}s (attempt {attempt + 2}/{MAX_HTTP_ATTEMPTS})."
+                )
+                time.sleep(delay)
+                continue
+            raise RuntimeError(
+                f"API request failed ({exc.code}): {detail[:600]}"
+            ) from exc
+        except urllib.error.URLError as exc:
+            if attempt < MAX_HTTP_ATTEMPTS - 1:
+                delay = min(2 ** (attempt + 1), 30)
+                print(
+                    f"Network request failed; retrying in {delay}s "
+                    f"(attempt {attempt + 2}/{MAX_HTTP_ATTEMPTS})."
+                )
+                time.sleep(delay)
+                continue
+            raise RuntimeError(f"Network request failed: {exc}") from exc
+    raise RuntimeError("API request exhausted retry attempts.")
 
 
 def get_access_token() -> str:
