@@ -384,44 +384,6 @@ if (currentYear) {
   currentYear.textContent = new Date().getFullYear();
 }
 
-// Load catalogue
-async function initializeGameLaunch() {
-  try {
-    const response = await fetch(DATA_URL);
-
-    if (!response.ok) {
-      throw new Error(
-        `Catalogue request failed: ${response.status}`
-      );
-    }
-
-    const data = await response.json();
-
-    if (!Array.isArray(data.games)) {
-      throw new Error("Invalid game catalogue format");
-    }
-
-    games = data.games;
-
-    renderGames();
-    renderFeaturedGame();
-    updateStatistics();
-
-  } catch (error) {
-    console.error("Game Launch catalogue error:", error);
-
-    if (gameGrid) {
-      gameGrid.innerHTML = `
-        <div class="empty-state">
-          Unable to load the game catalogue.
-          Please check the data file and try again.
-        </div>
-      `;
-    }
-  }
-}
-
-
 // Release Calendar
 let calendarDate = new Date();
 calendarDate.setDate(1);

@@ -1,11 +1,11 @@
 {
   "metadata": {
     "project": "Game Launch",
-    "data_type": "preview",
+    "data_type": "mixed",
     "last_updated": "2026-12-02T15:45:08.062077+00:00",
-    "notice": "Demonstration records only. Release dates and popularity values are not verified.",
+    "notice": "Catalogue entries are refreshed from IGDB where available. Some release dates remain unverified. Popularity scores are catalogue-relative Game Launch scores, not official IGDB PopScore.",
     "popularity_source": "IGDB PopScore",
-    "popularity_method": "Weighted normalized popularity signals"
+    "popularity_method": "Weighted normalized popularity signals; minimum two signals"
   },
   "games": [
     {
