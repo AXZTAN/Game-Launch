@@ -11,50 +11,16 @@
 
   <link rel="icon" href="assets/images/branding/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/cinematic.css">
 </head>
 
-<body>
+<body><header class="launch-nav"><a class="launch-brand" href="index.html"><img src="assets/images/branding/logo.svg" alt="Game Launch"></a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Discover</a><a href="pages/popular.html">Popular</a><a href="pages/upcoming.html">Upcoming</a><a href="pages/calendar.html">Calendar</a><a href="pages/watchlist.html">Watchlist</a></nav><div class="launch-tools"><input id="globalSearch" type="search" aria-label="Search games" placeholder="Search games…"><button id="themeToggle" class="icon-button" aria-label="Toggle theme">☀</button></div><div class="scroll-progress"></div></header>
   <div class="app-shell">
 
-    <aside class="sidebar" id="sidebar">
-      <a class="brand" href="./">
-        <span class="brand-mark">GL</span>
-        <span>GAME<span class="brand-accent">LAUNCH</span></span>
-      </a>
-
-      <div class="sidebar-label">DISCOVER</div>
-      <nav class="sidebar-nav">
-        <a class="nav-link active" href="./">Overview</a>
-        <a class="nav-link" href="pages/popular.html">Popular Releases</a>
-        <a class="nav-link" href="pages/upcoming.html">Upcoming Games</a>
-        <a class="nav-link" href="pages/calendar.html">Release Calendar</a>
-      </nav>
-
-      <div class="sidebar-label">YOUR LIBRARY</div>
-      <nav class="sidebar-nav">
-        <a class="nav-link" href="pages/watchlist.html">My Watchlist</a>
-      </nav>
-
-      <div class="sidebar-bottom">
-        <a class="nav-link" href="pages/about.html">About Game Launch</a>
-        <span class="sidebar-version">Independent gaming release tracker</span>
-      </div>
-    </aside>
+    
 
     <main class="main-content">
-      <header class="topbar">
-        <button class="icon-button menu-button" id="menuButton" aria-label="Toggle menu">☰</button>
-
-        <div class="search-box">
-          <span>⌕</span>
-          <input id="globalSearch" type="search" placeholder="Search games, genres, platforms...">
-          <kbd>SEARCH</kbd>
-        </div>
-
-        <div class="topbar-actions">
-          <button class="icon-button" id="themeToggle" aria-label="Switch theme">☀</button>
-        </div>
-      </header>
+      
 
       <div class="page-content">
 
@@ -105,7 +71,7 @@
           </div>
         </section>
 
-        <section class="games-section">
+        <div id="discoveryRows"></div><section class="games-section">
           <div class="section-heading">
             <div>
               <span class="eyebrow">WHAT'S COMING</span>

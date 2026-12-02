@@ -194,7 +194,7 @@ function renderGames() {
 
     return `
       <article class="game-card">
-        <div class="game-art">${art}</div>
+        <button class="game-art art-button" data-detail="${escapeHTML(game.id)}" aria-label="View ${title}">${art}</button>
 
         <div class="game-info">
           <div class="game-meta">
@@ -262,46 +262,17 @@ function updateStatistics() {
   if (saved) saved.textContent = watchlist.length;
 }
 
-function renderFeaturedGame() {
-  const featured = document.getElementById("featuredGame");
-  if (!featured) return;
-
-  const game = [...games]
-    .filter(item => isUpcoming(item))
-    .sort((a, b) => {
-      const scoreA = Number.isFinite(a.popularity_score)
-        ? a.popularity_score
-        : -1;
-
-      const scoreB = Number.isFinite(b.popularity_score)
-        ? b.popularity_score
-        : -1;
-
-      return scoreB - scoreA;
-    })[0];
-
-  if (!game) {
-    featured.innerHTML = `
-      <div><h2>No featured game available</h2></div>
-    `;
-    return;
-  }
-
-  featured.innerHTML = `
-    <div>
-      <span class="featured-tag">CATALOGUE SPOTLIGHT</span>
-      <h2>${escapeHTML(game.title)}</h2>
-      <p>
-        ${(game.genre || []).map(escapeHTML).join(" · ")}
-        <br>
-        Release: ${escapeHTML(gameDate(game))}
-        <br>
-        Developer: ${escapeHTML(game.developer || "To be announced")}
-      </p>
-    </div>
-  `;
+let featuredIndex=0, featuredTimer;
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+function cover(g){return typeof g.cover_image==='string' && /^https?:\/\//i.test(g.cover_image) ? `<img src="${escapeHTML(g.cover_image)}" alt="${escapeHTML(g.title)}" loading="lazy">` : '<span class="game-art-placeholder">GL</span>';}
+function renderFeaturedGame(){
+ const el=document.getElementById('featuredGame'); if(!el)return;
+ const list=games.filter(isUpcoming).sort((a,b)=>(b.popularity_score??-1)-(a.popularity_score??-1)).slice(0,6); if(!list.length){el.textContent='No featured games available';return;}
+ const g=list[featuredIndex%list.length]; el.innerHTML=`<div class="hero-art">${cover(g)}</div><div class="hero-copy"><span class="featured-tag">CATALOGUE SPOTLIGHT · ${featuredIndex%list.length+1}/${list.length}</span><h2>${escapeHTML(g.title)}</h2><p>${escapeHTML(gameDate(g))} · ${escapeHTML(g.platforms.join(' · '))}</p><p>${countdown(g)}</p><button class="primary-button" data-detail="${escapeHTML(g.id)}">View details</button> <button class="watch-button" data-watch="${escapeHTML(g.id)}">${watchlist.includes(g.id)?'✓ Saved':'+ Watchlist'}</button><div class="hero-controls"><button data-hero="-1" aria-label="Previous featured game">←</button><button data-hero="1" aria-label="Next featured game">→</button><button data-pause>${featuredTimer?'Pause':'Play'}</button></div></div>`;
 }
-
+function startHero(){if(featuredTimer||reducedMotion.matches||!document.getElementById('featuredGame'))return;featuredTimer=setInterval(()=>{if(!document.hidden&&!document.getElementById('featuredGame').matches(':hover,:focus-within')){featuredIndex++;renderFeaturedGame();}},10000);}
+function renderDiscovery(){const root=document.getElementById('discoveryRows');if(!root)return;const all=games.filter(isUpcoming);const ranked=[...all].sort((a,b)=>(b.popularity_score??-1)-(a.popularity_score??-1));const now=new Date();const days=g=>g.release_date_precision==='day'&&g.release_date_status==='confirmed'?(new Date(g.release_date+'T23:59:59')-now)/86400000:Infinity;const groups=[['Most anticipated',ranked,'popular'],['Launching this week',ranked.filter(g=>days(g)>=0&&days(g)<=7),'calendar'],['Launching this month',ranked.filter(g=>days(g)>=0&&g.release_date?.slice(0,7)===`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}`),'calendar'],['Upcoming AAA',ranked.filter(g=>g.release_type==='AAA'),'upcoming'],['Upcoming indie',ranked.filter(g=>(g.genre||[]).includes('Indie')||g.release_type==='Indie'),'upcoming'],['Release date TBA',ranked.filter(g=>!g.release_date),'upcoming']];root.innerHTML=groups.filter(x=>x[1].length).map(([title,items,url])=>`<section class="discovery-section"><div class="section-heading"><h2>${title}</h2><a class="text-link" href="pages/${url}.html">Explore →</a></div><div class="discovery-track" tabindex="0" aria-label="${title}">${items.slice(0,12).map(g=>`<button class="discovery-card" data-detail="${escapeHTML(g.id)}"><div class="game-art">${cover(g)}</div><strong>${escapeHTML(g.title)}</strong><small>${escapeHTML(gameDate(g))}</small></button>`).join('')}</div></section>`).join('');}
+document.addEventListener('click',e=>{if(e.target.closest('#gameGrid'))return;const d=e.target.closest('[data-detail]');if(d)showDetails(d.dataset.detail);const w=e.target.closest('[data-watch]');if(w){toggleWatchlist(w.dataset.watch);renderFeaturedGame();}const h=e.target.closest('[data-hero]');if(h){featuredIndex=Math.max(0,featuredIndex+Number(h.dataset.hero)+6);renderFeaturedGame();}if(e.target.closest('[data-pause]')){if(featuredTimer){clearInterval(featuredTimer);featuredTimer=null;}else startHero();renderFeaturedGame();}});
 function saveWatchlist() {
   localStorage.setItem(
     "gameLaunchWatchlist",
@@ -557,7 +528,7 @@ function renderCalendarList(releases, year, month) {
         )}</span>
       </div>
 
-      <div class="calendar-release-info">
+      <div class="calendar-cover">${cover(game)}</div><div class="calendar-release-info">
         <h3>${escapeHTML(game.title)}</h3>
         <p>${(game.platforms || []).map(escapeHTML).join(" · ") || "Platforms TBA"}</p>
       </div>
@@ -616,7 +587,7 @@ async function initializeGameLaunch() {
     const requested = new URLSearchParams(location.search).get('game'); if(requested) showDetails(requested);
 
     renderGames();
-    renderFeaturedGame();
+    startHero(); renderFeaturedGame(); renderDiscovery();
     updateStatistics();
     renderCalendar();
 
@@ -656,8 +627,13 @@ function showDetails(id) {
   localStorage.setItem('glRecent',JSON.stringify([id,...recent.filter(x=>x!==id)].slice(0,8))); renderRecent();
   document.getElementById('gameDetails')?.remove();
   const d = document.createElement('dialog'); d.id='gameDetails'; d.className='game-details';
-  d.innerHTML = `<button class="detail-close" aria-label="Close details">×</button><h2>${escapeHTML(g.title)}</h2><p>${escapeHTML(gameDate(g))}</p><p>${escapeHTML(g.platforms.join(' · '))}</p><p>${escapeHTML(g.developer || 'Developer TBA')} · ${escapeHTML(g.publisher || 'Publisher TBA')}</p><p>${escapeHTML(g.description || 'No description available.')}</p><button class="detail-share">Copy game link</button>`;
+  d.innerHTML = `<button class="detail-close" aria-label="Close details">×</button><div class="detail-cover">${cover(g)}</div><h2>${escapeHTML(g.title)}</h2><p>${escapeHTML(gameDate(g))}</p><p>${escapeHTML(g.platforms.join(' · '))}</p><p>${escapeHTML(g.developer || 'Developer TBA')} · ${escapeHTML(g.publisher || 'Publisher TBA')}</p><p>${escapeHTML(g.description || 'No description available.')}</p><button class="detail-share">Copy game link</button>`;
   document.body.append(d); d.querySelector('.detail-close').onclick=()=>d.close(); d.querySelector('.detail-share').onclick=async e=>{const url=new URL(location.href);url.searchParams.set('game',id);try{await navigator.clipboard.writeText(url.href);e.target.textContent='Copied';}catch{e.target.textContent='Copy failed';}}; d.showModal();
 }
-initializeGameLaunch();
+document.addEventListener('pointermove',e=>{const c=e.target.closest('.game-card,.discovery-card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',`${e.clientX-r.left}px`);c.style.setProperty('--my',`${e.clientY-r.top}px`);}});
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&e.target.closest('.game-art,.hero-art,.detail-cover,.calendar-cover')){e.target.replaceWith(Object.assign(document.createElement('span'),{className:'game-art-placeholder',textContent:'GL'}));}},true);
+window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;document.querySelector('.scroll-progress')?.style.setProperty('width',`${max>0?scrollY/max*100:0}%`);},{passive:true});
+if(!gameGrid)globalSearch?.addEventListener('keydown',e=>{if(e.key==='Enter')location.href=(location.pathname.includes('/pages/')?'':'pages/')+'upcoming.html?q='+encodeURIComponent(globalSearch.value);});
+if(globalSearch)globalSearch.value=new URLSearchParams(location.search).get('q')||'';
+if(gameGrid||document.getElementById('releaseCalendar')||document.body.dataset.page==='calendar')initializeGameLaunch();
 
