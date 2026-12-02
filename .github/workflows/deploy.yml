@@ -31,6 +31,14 @@ jobs:
         with:
           python-version: '3.12'
 
+
+      - name: Discover upcoming games
+        env:
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+        run: python scripts/discover_games.py
+
+
       - name: Update IGDB popularity data
         env:
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
