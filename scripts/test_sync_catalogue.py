@@ -9,6 +9,20 @@ SPEC.loader.exec_module(sync)
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_old_original_release_excludes_future_port(self):
+        game = {"release_date": "2030-01-01", "release_date_status": "unverified", "popularity_score": 99}
+        sync.refresh_lifecycle(game, {"first_release_date": 1577836800})
+        self.assertEqual(game["status"], "released")
+        self.assertIsNone(game["popularity_score"])
+
+    def test_cancelled_and_postponed(self):
+        for name, expected in [("Cancelled", "cancelled"), ("Postponed", "postponed"), ("Early Access", "released")]:
+            game = {"release_date": "2030-01-01"}
+            sync.refresh_lifecycle(game, {"game_status": {"status": name}})
+            self.assertEqual(game["status"], expected)
+            if expected == "postponed":
+                self.assertIsNone(game["release_date"])
+
     def test_percentiles_are_comparable(self):
         result = sync.percentile_scores({1: 10.0, 2: 20.0, 3: 30.0})
         self.assertLess(result[1], result[2])

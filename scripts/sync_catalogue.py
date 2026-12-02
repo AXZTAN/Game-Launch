@@ -204,7 +204,7 @@ def fetch_upcoming_release_records(token: str) -> list[dict[str, Any]]:
     fields = (
         "date,human,status.name,platform.name,"
         "game.id,game.name,game.slug,game.first_release_date,"
-        "game.version_parent,game.platforms.name,game.genres.name,"
+        "game.version_parent,game.game_status.status,game.platforms.name,game.genres.name,"
         "game.cover.image_id,"
         "game.involved_companies.developer,"
         "game.involved_companies.publisher,"
@@ -243,6 +243,37 @@ def date_precision(record):
     return "unknown"
 
 
+def lifecycle_status(info, today=None):
+    """Use original launch, not a later platform release, for eligibility."""
+    today = today or datetime.now(timezone.utc).date()
+    status = info.get("game_status") or {}
+    name = str(status.get("status", status.get("name", "")) if isinstance(status, dict) else "").casefold()
+    if "cancel" in name:
+        return "cancelled"
+    if "rumor" in name or "rumour" in name:
+        return "excluded"
+    if "released" == name.strip() or "early access" in name or "offline" in name or "delisted" in name:
+        return "released"
+    first = info.get("first_release_date")
+    if first and datetime.fromtimestamp(first, timezone.utc).date() < today:
+        return "released"
+    if "postpon" in name:
+        return "postponed"
+    return "upcoming"
+
+
+def refresh_lifecycle(game, info, today=None):
+    today = today or datetime.now(timezone.utc).date()
+    status = lifecycle_status(info, today)
+    first = info.get("first_release_date")
+    game["first_release_date"] = datetime.fromtimestamp(first, timezone.utc).date().isoformat() if first else None
+    game["status"] = status
+    if status == "postponed" or (status == "upcoming" and (game.get("release_date") or "9999") < today.isoformat()):
+        game.update(release_date=None, release_date_status="unverified", release_date_precision="unknown", release_date_label="")
+    if status in ("released", "cancelled", "excluded"):
+        game.update(popularity_score=None, popularity_rank=None, popularity_status="unranked", popularity_signals={}, popularity_signal_count=0)
+
+
 def make_game_record(record: dict[str, Any]) -> dict[str, Any] | None:
     game = record.get("game")
     if not isinstance(game, dict):
@@ -257,7 +288,7 @@ def make_game_record(record: dict[str, Any]) -> dict[str, Any] | None:
     # Ignore ports/editions of games that originally launched in the past.
     first_release = game.get("first_release_date")
     now = int(datetime.now(timezone.utc).timestamp())
-    if first_release and first_release <= now:
+    if lifecycle_status(game) in ("released", "cancelled", "excluded") or game.get("version_parent"):
         return None
 
     release_day = datetime.fromtimestamp(
@@ -297,7 +328,7 @@ def make_game_record(record: dict[str, Any]) -> dict[str, Any] | None:
         "cover_image": cover_url,
         "store_links": [],
         "source": "IGDB",
-        "status": "upcoming",
+        "status": lifecycle_status(game),
         "popularity_score": None,
         "popularity_rank": None,
         "popularity_status": "unranked",
@@ -514,18 +545,20 @@ def main() -> None:
     today = datetime.now(timezone.utc).date().isoformat()
     for start in range(0, len(ids), 250):
         chunk = ",".join(map(str, ids[start:start+250]))
-        for info in igdb("games", f"fields id,cover.image_id,summary,first_release_date; where id = ({chunk}); limit 500;", token):
+        for info in igdb("games", f"fields id,cover.image_id,summary,first_release_date,game_status.status,version_parent; where id = ({chunk}); limit 500;", token):
             g = by_id[info["id"]]
             cover = info.get("cover") or {}
             if isinstance(cover, dict) and cover.get("image_id"):
                 g["cover_image"] = f'https://images.igdb.com/igdb/image/upload/t_cover_big/{cover["image_id"]}.jpg'
             if info.get("summary"):
                 g["description"] = info["summary"]
-            first = info.get("first_release_date")
-            if first and datetime.fromtimestamp(first, timezone.utc).date().isoformat() < today and g.get("release_date_precision") == "day" and g.get("release_date_status") == "confirmed" and (g.get("release_date") or "9999") < today:
-                g["status"] = "released"
+            refresh_lifecycle(g, info)
+            if info.get("version_parent"):
+                g["status"] = "excluded"
+    eligible = [g for g in games if g.get("status") in ("upcoming", "postponed", "preview")]
+    print(f"Excluded from upcoming: {len(games) - len(eligible)}")
     print("Calculating catalogue-relative popularity...")
-    ranked, unranked = update_popularity(games, token)
+    ranked, unranked = update_popularity(eligible, token)
 
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     metadata = data.setdefault("metadata", {})

@@ -1,3 +1,6 @@
+function isUpcoming(game) {
+  return !["released", "cancelled", "excluded"].includes(game.status);
+}
 
 const DATA_URL = window.location.pathname.includes("/pages/")
   ? "../data/games.json"
@@ -96,7 +99,7 @@ function getFilteredGames() {
       selectedPlatform === "all" ||
       (game.platforms || []).includes(selectedPlatform);
 
-    const isNotReleased = game.status !== "released";
+    const isNotReleased = isUpcoming(game);
 
     const matchesPage =
       page === "watchlist"
@@ -238,11 +241,11 @@ function updateStatistics() {
   const now = new Date();
 
   const upcomingGames = games.filter(game =>
-    game.status !== "released"
+    isUpcoming(game)
   );
 
   const monthlyGames = games.filter(game => {
-    if (!game.release_date || game.release_date_precision !== "day" || game.release_date_status !== "confirmed" || game.status === "released") return false;
+    if (!game.release_date || game.release_date_precision !== "day" || game.release_date_status !== "confirmed" || !isUpcoming(game)) return false;
 
     const date = new Date(game.release_date + "T12:00:00");
 
@@ -264,7 +267,7 @@ function renderFeaturedGame() {
   if (!featured) return;
 
   const game = [...games]
-    .filter(item => item.status !== "released")
+    .filter(item => isUpcoming(item))
     .sort((a, b) => {
       const scoreA = Number.isFinite(a.popularity_score)
         ? a.popularity_score
@@ -417,7 +420,7 @@ function getCalendarReleases() {
     const dateStatus = game.release_date_status;
 
     return (
-      game.status !== "released" &&
+      isUpcoming(game) &&
       game.release_date && game.release_date_precision === "day" &&
       (dateStatus === "confirmed" || dateStatus === "estimated")
     );
