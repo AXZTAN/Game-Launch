@@ -185,13 +185,9 @@ def release_status(status: Any) -> str:
     if not isinstance(status, dict):
         return "unverified"
     name = str(status.get("name", "")).strip().casefold()
-    if any(word in name for word in ("cancel", "rumor", "rumour", "tbd", "tba")):
-        return "unverified"
-    if "unconfirm" in name or "not confirmed" in name:
-        return "unverified"
-    if "confirm" in name:
+    if name in {"confirmed", "release date confirmed", "officially confirmed"}:
         return "confirmed"
-    if any(word in name for word in ("estimated", "tentative")):
+    if name in {"estimated", "tentative"}:
         return "estimated"
     return "unverified"
 
@@ -205,7 +201,7 @@ def fetch_upcoming_release_records(token: str) -> list[dict[str, Any]]:
         "date,human,status.name,platform.name,"
         "game.id,game.name,game.slug,game.first_release_date,"
         "game.version_parent,game.game_status.status,game.platforms.name,game.genres.name,"
-        "game.cover.image_id,"
+        "game.cover.image_id,game.websites.url,"
         "game.involved_companies.developer,"
         "game.involved_companies.publisher,"
         "game.involved_companies.company.name"
@@ -262,6 +258,12 @@ def lifecycle_status(info, today=None):
     return "upcoming"
 
 
+def clear_release_evidence(game):
+    for field in ("release_date_verified_at", "release_date_platform",
+                  "release_date_source", "release_date_source_url"):
+        game.pop(field, None)
+
+
 def refresh_lifecycle(game, info, today=None):
     today = today or datetime.now(timezone.utc).date()
     status = lifecycle_status(info, today)
@@ -270,8 +272,28 @@ def refresh_lifecycle(game, info, today=None):
     game["status"] = status
     if status == "postponed" or (status == "upcoming" and (game.get("release_date") or "9999") < today.isoformat()):
         game.update(release_date=None, release_date_status="unverified", release_date_precision="unknown", release_date_label="")
+        clear_release_evidence(game)
     if status in ("released", "cancelled", "excluded"):
         game.update(popularity_score=None, popularity_rank=None, popularity_status="unranked", popularity_signals={}, popularity_signal_count=0)
+
+
+def store_urls(websites: Any) -> list[str]:
+    hosts = {
+        "store.steampowered.com", "www.gog.com", "store.epicgames.com",
+        "www.nintendo.com", "store.playstation.com", "www.xbox.com",
+    }
+    links = []
+    for website in websites if isinstance(websites, list) else []:
+        url = website.get("url") if isinstance(website, dict) else None
+        if not isinstance(url, str):
+            continue
+        try:
+            parsed = urllib.parse.urlsplit(url)
+        except ValueError:
+            continue
+        if parsed.scheme == "https" and parsed.netloc.lower() in hosts:
+            links.append(urllib.parse.urlunsplit(("https", parsed.netloc, parsed.path, "", "")))
+    return list(dict.fromkeys(links))
 
 
 def make_game_record(record: dict[str, Any]) -> dict[str, Any] | None:
@@ -316,6 +338,12 @@ def make_game_record(record: dict[str, Any]) -> dict[str, Any] | None:
         "release_date_precision": date_precision(record),
         "release_date_label": record.get("human") or "",
         "platforms": list(dict.fromkeys(platforms)),
+        "platform_releases": [{
+            "platform": "PC" if platform["name"] == "PC (Microsoft Windows)" else platform["name"],
+            "date": release_day,
+            "precision": date_precision(record), "label": record.get("human") or "",
+            "confidence": release_status(record.get("status")), "source": "IGDB",
+        }] if isinstance(platform, dict) and platform.get("name") else [],
         "genre": named_values(game.get("genres")),
         "release_type": "Game",
         "developer": company_values(
@@ -326,7 +354,7 @@ def make_game_record(record: dict[str, Any]) -> dict[str, Any] | None:
         ),
         "description": "",
         "cover_image": cover_url,
-        "store_links": [],
+        "store_links": store_urls(game.get("websites")),
         "source": "IGDB",
         "status": lifecycle_status(game),
         "popularity_score": None,
@@ -335,6 +363,16 @@ def make_game_record(record: dict[str, Any]) -> dict[str, Any] | None:
         "popularity_signals": {},
         "popularity_signal_count": 0,
     }
+
+
+def merge_platform_releases(old, fresh):
+    records = {item["platform"]: item for item in old}
+    for item in fresh:
+        current = records.get(item["platform"])
+        if current and current.get("source_url") and current["date"] == item["date"]:
+            continue
+        records[item["platform"]] = item
+    return list(records.values())
 
 
 def merge_catalogue(records: list[dict[str, Any]],
@@ -363,6 +401,12 @@ def merge_catalogue(records: list[dict[str, Any]],
             current["platforms"] = list(dict.fromkeys(
                 current["platforms"] + fresh["platforms"]
             ))
+            earlier = {item["platform"]: item for item in current["platform_releases"]}
+            for item in fresh["platform_releases"]:
+                previous = earlier.get(item["platform"])
+                if previous is None or item["date"] < previous["date"]:
+                    earlier[item["platform"]] = item
+            current["platform_releases"] = list(earlier.values())
             # Earliest future date is retained because records are sorted.
             if fresh["release_date"] < current["release_date"]:
                 current["release_date"] = fresh["release_date"]
@@ -383,6 +427,15 @@ def merge_catalogue(records: list[dict[str, Any]],
             added += 1
             continue
 
+        if existing.get("release_date_source_url"):
+            same_date = (fresh["release_date"] == existing.get("release_date")
+                         and fresh["release_date_precision"] == "day"
+                         and fresh["release_date_status"] != "estimated")
+            if same_date:
+                fresh["release_date_status"] = "confirmed"
+            else:
+                clear_release_evidence(existing)
+
         # Keep hand-authored content; refresh factual fields when IGDB has data.
         for key in (
             "release_date", "release_date_status", "release_date_precision", "release_date_label", "platforms", "genre",
@@ -399,6 +452,14 @@ def merge_catalogue(records: list[dict[str, Any]],
                 else:
                     existing[key] = value
 
+        if fresh["store_links"]:
+            existing_links = existing.get("store_links") or []
+            existing["store_links"] = existing_links + [
+                link for link in fresh["store_links"] if link not in existing_links
+            ]
+        existing["platform_releases"] = merge_platform_releases(
+            existing.get("platform_releases") or [], fresh["platform_releases"]
+        )
         existing["igdb_id"] = game_id
         existing["source"] = "IGDB"
         if existing.get("status") == "preview":

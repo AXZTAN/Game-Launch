@@ -135,9 +135,9 @@
 .filter-row select {
   min-height: 40px;
   padding: 0 34px 0 12px;
-  color: var(--text, #f5f7ff);
-  background: var(--surface, #111827);
-  border: 1px solid var(--border, #273247);
+  color: var(--text, #f3f9ff);
+  background: var(--surface, #182f49);
+  border: 1px solid var(--border, #3d5d80);
   border-radius: 9px;
   font: inherit;
   font-size: 12px;
@@ -145,8 +145,8 @@
 }
 
 .filter-row select:focus {
-  outline: 1px solid var(--cyan, #22d3ee);
-  border-color: var(--cyan, #22d3ee);
+  outline: 1px solid var(--cyan, #adc6ff);
+  border-color: var(--cyan, #adc6ff);
 }
 
 .empty-state {
@@ -388,7 +388,7 @@
   min-width: 38px;
   height: 38px;
   color: var(--cyan);
-  background: rgba(54, 217, 245, 0.12);
+  background: rgba(105, 189, 245, 0.12);
   border-radius: 10px;
   font-size: 20px;
 }

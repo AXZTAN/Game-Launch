@@ -89,3 +89,11 @@ MIT. See [LICENSE](LICENSE).
 ### IGDB rate limits
 
 The catalogue updater spaces IGDB API requests and retries temporary HTTP 429/5xx responses with backoff. The scheduled workflow is hourly; GitHub may delay scheduled runs.
+
+## Browser regression checks
+
+With Node.js 20+ and Python installed, run `npm ci`, `npx playwright-core install chromium`, then `npm test`. The suite starts a local test server and checks the site on desktop and phone with different motion preferences. It uses a fixed sample catalogue and never deploys. Set `GAME_LAUNCH_BROWSER_CHANNEL` to `msedge` to use an installed Microsoft Edge instead of downloading Chromium.
+
+## Release data review
+
+Run `python scripts/audit_releases.py` before publishing. Add `--check-links` to check store URLs over HTTPS, or `--strict` to make outstanding review items fail the check.

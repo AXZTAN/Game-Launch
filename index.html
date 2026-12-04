@@ -9,13 +9,14 @@
   <meta name="description" content="Discover upcoming video game releases across PC, PlayStation, Xbox and Nintendo. Explore popular games, release dates and launch countdowns.">
   <meta name="theme-color" content="#0b1020">
 
-  <link rel="icon" href="assets/images/branding/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/main.css">
-<link rel="stylesheet" href="assets/css/cinematic.css">
-<link rel="stylesheet" href="assets/css/holographic.css">
+  <link rel="icon" href="assets/images/branding/favicon.svg?v=blueprint" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/main.css?v=no-recent-games">
+<link rel="stylesheet" href="assets/css/cinematic.css?v=blueprint">
+<link rel="stylesheet" href="assets/css/holographic.css?v=no-radar-agenda">
+  <link rel="preconnect" href="https://images.igdb.com">
 </head>
 
-<body><header class="launch-nav"><a class="launch-brand" href="index.html"><img src="assets/images/branding/logo.svg" alt="Game Launch"></a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Discover</a><a href="pages/popular.html">Popular</a><a href="pages/upcoming.html">Upcoming</a><a href="pages/calendar.html">Calendar</a><a href="pages/watchlist.html">Watchlist</a></nav><div class="launch-tools"><input id="globalSearch" type="search" aria-label="Search games" placeholder="Search games…"><button id="themeToggle" class="icon-button" aria-label="Toggle theme">☀</button></div><div class="scroll-progress"></div></header>
+<body><header class="launch-nav"><a class="launch-brand" href="index.html"><img src="assets/images/branding/logo.svg?v=blueprint" alt="Game Launch"></a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Discover</a><a href="pages/popular.html">Popular</a><a href="pages/upcoming.html">Upcoming</a><a href="pages/calendar.html">Calendar</a><a href="pages/watchlist.html">Watchlist</a></nav><div class="launch-tools"><input id="globalSearch" type="search" aria-label="Search games" placeholder="Search"><button id="themeToggle" class="icon-button" aria-label="Toggle theme">☀</button></div><div class="scroll-progress"></div></header>
   <div class="app-shell">
 
     
@@ -23,91 +24,50 @@
     <main class="main-content">
       
 
-      <div class="page-content">
+      <div class="page-content discover-page">
 
-        <section class="welcome-section">
-          <div>
-            <div class="eyebrow">YOUR GAMING RELEASE HUB</div>
-            <h1>Discover What's <span class="gradient-text">Launching Next.</span></h1>
-            <p>Every game. Every platform. Every launch. All in one place.</p>
-          </div>
-        </section>
-
-
-
-        <section class="featured-section">
-          <div class="section-heading">
+        <div class="discover-header">
+          <section class="welcome-section">
             <div>
-              <span class="eyebrow">SPOTLIGHT</span>
-              <h2>Featured Game</h2>
+              <h1>Discover What's <span class="gradient-text">Launching Next.</span></h1>
+              <p>Every game. Every platform. Every launch. All in one place.</p>
             </div>
+          </section>
+          <section class="stats-grid" aria-label="Catalogue statistics">
+            <article class="stat-card">
+              <strong id="totalGames">—</strong>
+              <span class="stat-label">Tracked games</span>
+            </article>
+            <article class="stat-card">
+              <strong id="upcomingGames">—</strong>
+              <span class="stat-label">Upcoming</span>
+            </article>
+            <a class="stat-card" href="#expected-this-month">
+              <strong id="monthlyGames">&mdash;</strong>
+              <span class="stat-label">Expected this month</span>
+            </a>
+            <a class="stat-card" href="#expected-next-month">
+              <strong id="nextMonthGames">&mdash;</strong>
+              <span class="stat-label">Expected next month</span>
+            </a>
+            <article class="stat-card">
+              <strong id="watchlistCount">0</strong>
+              <span class="stat-label">Your watchlist</span>
+            </article>
+          </section>
+        </div>
+
+        <section class="release-radar" aria-labelledby="radarHeading">
+          <div class="radar-heading">
+            <h2 id="radarHeading">Release Radar</h2>
+            <a class="text-link" href="pages/calendar.html">Open Calendar &rarr;</a>
           </div>
-          <div class="featured-card" id="featuredGame">
-            <div>
-              <span class="featured-tag">FEATURED RELEASE</span>
-              <h2>Discover upcoming games</h2>
-              <p>Our featured game will appear here as the catalogue grows.</p>
-            </div>
+          <div class="radar-grid" id="releaseRadar">
+            <p class="loading-state">Loading upcoming release days…</p>
           </div>
         </section>
 
-                <section class="stats-grid">
-          <article class="stat-card">
-            <span class="stat-label">TRACKED GAMES</span>
-            <strong id="totalGames">—</strong>
-            <span class="stat-note">In our catalogue</span>
-          </article>
-          <article class="stat-card">
-            <span class="stat-label">UPCOMING</span>
-            <strong id="upcomingGames">—</strong>
-            <span class="stat-note">Awaiting release</span>
-          </article>
-          <article class="stat-card">
-            <span class="stat-label">CONFIRMED THIS MONTH</span>
-            <strong id="monthlyGames">—</strong>
-            <span class="stat-note">Confirmed day-level dates</span>
-          </article>
-          <article class="stat-card">
-            <span class="stat-label">YOUR WATCHLIST</span>
-            <strong id="watchlistCount">0</strong>
-            <span class="stat-note">Saved games</span>
-          </article>
-        </section>
-        <div id="discoveryRows"></div><section class="games-section">
-          <div class="section-heading">
-            <div>
-              <span class="eyebrow">WHAT'S COMING</span>
-              <h2>Upcoming Releases</h2>
-            </div>
-            <a href="pages/upcoming.html" class="text-link">Explore all →</a>
-          </div>
-
-          <div class="filter-bar">
-            <input id="gameSearch" type="search" placeholder="Find a game...">
-
-            <select id="platformFilter" aria-label="Filter by platform">
-              <option value="all">All Platforms</option>
-              <option value="PC">PC</option>
-              <option value="PlayStation 5">PlayStation 5</option>
-              <option value="Xbox Series X|S">Xbox Series X|S</option>
-              <option value="Nintendo Switch">Nintendo Switch</option>
-            </select>
-
-            <select id="sortFilter" aria-label="Sort games">
-              <option value="popular">Most Popular</option>
-              <option value="date">Release Date</option>
-              <option value="name">Alphabetical</option>
-            </select>
-          </div>
-
-          <div class="game-grid" id="gameGrid">
-            <div class="loading-state">Loading game catalogue...</div>
-          </div>
-
-          <p class="data-notice" id="dataNotice">
-            Preview catalogue. Release information will be connected to verified data sources.
-          </p>
-        </section>
+        <div id="discoveryRows"></div>
 
         <section class="section-bottom">
           <div>
@@ -133,7 +93,7 @@
     </main>
   </div>
 
-  <script src="assets/js/app.js"></script>
-<script src="assets/js/holographic.js"></script>
+  <script src="assets/js/app.js?v=calendar-history"></script>
+<script src="assets/js/holographic.js?v=universe"></script>
 </body>
 </html>
