@@ -2,15 +2,15 @@
   "metadata": {
     "project": "Game Launch",
     "data_type": "mixed",
-    "last_updated": "2026-12-18T19:00:22+00:00",
+    "last_updated": "2026-12-18T22:53:13+00:00",
     "notice": "Catalogue information is refreshed from IGDB where available. Popularity scores compare games in this catalogue and are not official IGDB PopScore values.",
     "popularity_source": "IGDB popularity primitives",
     "popularity_method": "Weighted catalogue-relative percentiles; minimum two signals",
     "discovery_source": "IGDB",
     "discovery_records": 5000,
-    "catalogue_size": 3909,
+    "catalogue_size": 3913,
     "ranked_games": 1135,
-    "unranked_games": 2115
+    "unranked_games": 2119
   },
   "games": [
     {
@@ -146330,7 +146330,9 @@
           "source": "IGDB"
         }
       ],
-      "genre": [],
+      "genre": [
+        "Adventure"
+      ],
       "release_type": "Game",
       "developer": "IndieGala",
       "publisher": "IndieGala",
@@ -151205,7 +151207,7 @@
         "Visual Novel"
       ],
       "release_type": "Game",
-      "developer": "",
+      "developer": "Waving",
       "publisher": "",
       "description": "",
       "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocx59.jpg",
@@ -184869,6 +184871,166 @@
       "popularity_signals": {},
       "popularity_signal_count": 0,
       "first_release_date": "2026-12-30"
+    },
+    {
+      "id": "fallwing-436569",
+      "igdb_id": 436569,
+      "title": "Fallwing",
+      "release_date": "2027-01-06",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 06, 2027",
+      "platforms": [
+        "iOS"
+      ],
+      "platform_releases": [
+        {
+          "platform": "iOS",
+          "date": "2027-01-06",
+          "precision": "day",
+          "label": "Jan 06, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Indie",
+        "Arcade"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "",
+      "description": "Fallwing is an endless freefall arcade game for iPhone, played with one thumb. The player steers a wing down a pit through the earth that grows faster and narrower the deeper it goes. Passing close to rock without touching it (a near miss) raises the score multiplier, up to 10x, while collisions cost lives. The fall passes through nine named layers, from The Throat near the surface to The Heart, 60 km down. The walls are built from scans of real rock, and every sound is a recording. The game has Game Center leaderboards and needs no account or connection.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzsp.jpg",
+      "store_links": [],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-06"
+    },
+    {
+      "id": "stoneway-436549",
+      "igdb_id": 436549,
+      "title": "Stoneway",
+      "release_date": "2027-02-16",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Feb 16, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-02-16",
+          "precision": "day",
+          "label": "Feb 16, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Simulator",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Emberline Games",
+      "publisher": "Emberline Games",
+      "description": "Stoneway is a first-person co-op incremental mining game about digging a 400-meter tunnel through a mountain to reopen the road to a village cut off by a landslide. Starting with only a pickaxe and a bucket, players break rock, carry it to a jaw crusher at the entrance and sell the gravel to pay for bigger buckets and stronger tools, from pneumatic breakers and drum cutters to a hydraulic rock burster that splits open veins of gold.\n\nAs the tunnel grows longer, conveyor belts, wheelbarrows and rock vacuums take over the hauling, while lamplit timber supports line the way toward the valley on the far side. The game can be played solo or online with up to four players, who split the work, share the money from every sale and upgrade their own tools.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzru.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5771980/Stoneway/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-02-16"
+    },
+    {
+      "id": "happy-weekend-mini-fandisc-vol-01-shiina-yuki-hanasaki-koharu-436536",
+      "igdb_id": 436536,
+      "title": "Happy Weekend Mini Fandisc Vol.01: Shiina Yuki & Hanasaki Koharu",
+      "release_date": "2027-02-26",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Feb 26, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-02-26",
+          "precision": "day",
+          "label": "Feb 26, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Visual Novel"
+      ],
+      "release_type": "Game",
+      "developer": "Hooksoft",
+      "publisher": "Hooksoft",
+      "description": "",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzre.jpg",
+      "store_links": [],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-02-26"
+    },
+    {
+      "id": "aigata-touta-love-hexa-436572",
+      "igdb_id": 436572,
+      "title": "Aigata Touta Love Hexa",
+      "release_date": "2027-03-26",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Mar 26, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-03-26",
+          "precision": "day",
+          "label": "Mar 26, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Visual Novel"
+      ],
+      "release_type": "Game",
+      "developer": "Liar-soft",
+      "publisher": "Liar-soft",
+      "description": "",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzst.jpg",
+      "store_links": [],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-03-26"
     }
   ]
 }
