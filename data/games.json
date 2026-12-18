@@ -2,15 +2,15 @@
   "metadata": {
     "project": "Game Launch",
     "data_type": "mixed",
-    "last_updated": "2026-12-18T06:44:45+00:00",
+    "last_updated": "2026-12-18T14:00:25+00:00",
     "notice": "Catalogue information is refreshed from IGDB where available. Popularity scores compare games in this catalogue and are not official IGDB PopScore values.",
     "popularity_source": "IGDB popularity primitives",
     "popularity_method": "Weighted catalogue-relative percentiles; minimum two signals",
     "discovery_source": "IGDB",
     "discovery_records": 5000,
-    "catalogue_size": 3901,
+    "catalogue_size": 3907,
     "ranked_games": 1137,
-    "unranked_games": 2109
+    "unranked_games": 2115
   },
   "games": [
     {
@@ -13044,7 +13044,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "day",
       "release_date_label": "Dec 10, 2026",
-      "first_release_date": "2026-12-10",
+      "first_release_date": "2026-12-14",
       "platform_releases": [
         {
           "platform": "PC",
@@ -17245,7 +17245,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "day",
       "release_date_label": "Dec 14, 2026",
-      "first_release_date": "2026-12-14",
+      "first_release_date": "2023-10-30",
       "platform_releases": [
         {
           "platform": "Mac",
@@ -29123,7 +29123,7 @@
       "popularity_signal_count": 3,
       "release_date_precision": "year",
       "release_date_label": "2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": "2027-12-31",
       "platform_releases": [
         {
           "platform": "PC",
@@ -57155,7 +57155,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "year",
       "release_date_label": "2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": "2027-12-31",
       "platform_releases": [
         {
           "platform": "PC",
@@ -145047,7 +145047,8 @@
       "store_links": [
         "https://store.steampowered.com/app/3417530",
         "https://www.gog.com/en/game/panzer_dragoon_zwei_remake",
-        "https://store.playstation.com/en-us/concept/10014061"
+        "https://store.playstation.com/en-us/concept/10014061",
+        "https://www.xbox.com/en-us/games/store/-/9P87KXG4Q4MQ"
       ],
       "source": "IGDB",
       "status": "upcoming",
@@ -153031,7 +153032,7 @@
         "igdb_want_to_play": 2.095478377e-06
       },
       "popularity_signal_count": 2,
-      "first_release_date": "2027-03-01"
+      "first_release_date": null
     },
     {
       "id": "star-archive-tidying-up-is-a-kind-of-magic-433180",
@@ -184490,6 +184491,305 @@
       "popularity_signals": {},
       "popularity_signal_count": 0,
       "first_release_date": "2027-01-15"
+    },
+    {
+      "id": "burning-boat-436407",
+      "igdb_id": 436407,
+      "title": "Burning Boat",
+      "release_date": "2026-12-24",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Dec 24, 2026",
+      "platforms": [
+        "PC (Microsoft Windows)",
+        "Mac"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2026-12-24",
+          "precision": "day",
+          "label": "Dec 24, 2026",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Mac",
+          "date": "2026-12-24",
+          "precision": "day",
+          "label": "Dec 24, 2026",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie",
+        "Visual Novel"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "",
+      "description": "Nanjing, 1402. As rebel forces breach Jinchuan Gate and the Imperial Palace goes up in flames, disgraced Imperial Guard officer Cui Li pulls a surviving girl named A-He from a courtyard well—only to uncover an official death register that already marked everyone in the untouched courtyard as dead. Ordered to escort her 800 li south along the Grand Canal, he soon discovers his own name is on the execution ledger.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzlm.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5736650/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2026-12-24"
+    },
+    {
+      "id": "eudia-of-the-sky-city-436404",
+      "igdb_id": 436404,
+      "title": "Eudia of the Sky City",
+      "release_date": "2026-12-28",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Dec 28, 2026",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2026-12-28",
+          "precision": "day",
+          "label": "Dec 28, 2026",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Role-playing (RPG)",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "Wasabi Entertainment",
+      "description": "Eudia of the Sky City is a role-playing game where you play as Eudia, a girl created to serve as the \"Unifier\" of the planet Kunepas. To save the planet from the brink of destruction, she sets out on an adventure across six dimensions. Examine the stone monuments hidden in dungeons to learn new skills. Talk to Telos to strengthen certain abilities. Gear up at shops and gain an edge on your adventure.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzli.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/4228670/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2026-12-28"
+    },
+    {
+      "id": "borrowed-glow-436408",
+      "igdb_id": 436408,
+      "title": "Borrowed Glow",
+      "release_date": "2026-12-28",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Dec 28, 2026",
+      "platforms": [
+        "PC (Microsoft Windows)",
+        "Mac"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2026-12-28",
+          "precision": "day",
+          "label": "Dec 28, 2026",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Mac",
+          "date": "2026-12-28",
+          "precision": "day",
+          "label": "Dec 28, 2026",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "",
+      "description": "Late 1990s. A snowbound old factory dormitory stands just 8 hours from demolition. Returning with only your father's old hand-crank flashlight, step through frozen corridors and memories to piece together a forgotten night from 20 years ago.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzlp.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5783710/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2026-12-28"
+    },
+    {
+      "id": "007-first-light-crown-of-aleph-436426",
+      "igdb_id": 436426,
+      "title": "007 First Light: Crown of Aleph",
+      "release_date": "2027-02-01",
+      "release_date_status": "unverified",
+      "release_date_precision": "month",
+      "release_date_label": "Feb 2027",
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)",
+        "PlayStation 5"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PlayStation 5",
+          "date": "2027-02-01",
+          "precision": "month",
+          "label": "Feb 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Xbox Series X|S",
+          "date": "2027-02-01",
+          "precision": "month",
+          "label": "Feb 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "PC",
+          "date": "2027-02-01",
+          "precision": "month",
+          "label": "Feb 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Adventure"
+      ],
+      "release_type": "Game",
+      "developer": "IO Interactive",
+      "publisher": "IO Interactive",
+      "description": "Since Bond's last visit to Aleph, MI6 and Bawma have kept up a fragile alliance. With THEIA gone, MI6 is scrambling to rebuild its intelligence network on the ground, and Bawma has connections everywhere. So when the Pirate King asks for Bond personally to help with a sensitive matter, MI6 sees a unique opportunity. In return, Bawma offers something MI6 badly wants: a lead on Isola Vale, who has been missing since the finale of 007 First Light.\n\nOn paper, Bond's task is simple: find out who is threatening the Pirate King before they strike. In practice, it takes 007 deep into the desert heart of Aleph, where every lead uncovers another secret and the trail of betrayal ends somewhere no one expected. Between high-speed motorcycle chases and relentless assassins, Bond's first mission as a 00 agent will put all of his skills to the test.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzmu.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5796940/007_First_Light_Crown_of_Aleph"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-02-01"
+    },
+    {
+      "id": "break-the-ice-cubes-436442",
+      "igdb_id": 436442,
+      "title": "Break the Ice (Cubes)",
+      "release_date": "2027-02-05",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Feb 05, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-02-05",
+          "precision": "day",
+          "label": "Feb 05, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Simulator",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Toastycedes",
+      "publisher": "Toastycedes",
+      "description": "A cozy first-person incremental game where you break 3,000,000 ice cubes for a mysterious snowman. Pick up, carry and deliver ice to the Ice Breaker machine, upgrade your tools, and automate your work or find your own way to clear every last cube. Play solo or team up with a friend in online co-op.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codznh.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5746500/BREAK_THE_ICE_cubes/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-02-05"
+    },
+    {
+      "id": "seven-twelve-tidy-up-thai-store-436411",
+      "igdb_id": 436411,
+      "title": "Seven Twelve: Tidy Up! Thai Store",
+      "release_date": "2027-02-11",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Feb 11, 2027",
+      "platforms": [
+        "Linux",
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-02-11",
+          "precision": "day",
+          "label": "Feb 11, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Linux",
+          "date": "2027-02-11",
+          "precision": "day",
+          "label": "Feb 11, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Simulator",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Two Mage Cats",
+      "publisher": "Two Mage Cats",
+      "description": "Seven Twelve: Tidy Up! Thai Store is a first-person tidying simulator set in a Thai convenience store. The player sorts and restocks thousands of products, fills the shelves and puts every item in its place. The store carries nearly a thousand different product types modelled after Thai packaging, which can be picked up and inspected up close, including readable ingredient lists, barcodes and short item stories.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzlz.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5823980/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-02-11"
     }
   ]
 }
