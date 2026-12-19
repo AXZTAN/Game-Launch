@@ -2,15 +2,15 @@
   "metadata": {
     "project": "Game Launch",
     "data_type": "mixed",
-    "last_updated": "2026-12-19T14:18:20+00:00",
+    "last_updated": "2026-12-19T18:33:58+00:00",
     "notice": "Catalogue information is refreshed from IGDB where available. Popularity scores compare games in this catalogue and are not official IGDB PopScore values.",
     "popularity_source": "IGDB popularity primitives",
     "popularity_method": "Weighted catalogue-relative percentiles; minimum two signals",
     "discovery_source": "IGDB",
     "discovery_records": 5000,
-    "catalogue_size": 3920,
+    "catalogue_size": 3924,
     "ranked_games": 1130,
-    "unranked_games": 2096
+    "unranked_games": 2100
   },
   "games": [
     {
@@ -9263,7 +9263,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "day",
       "release_date_label": "Dec 09, 2026",
-      "first_release_date": "2026-12-09",
+      "first_release_date": "2026-12-10",
       "platform_releases": [
         {
           "platform": "PC",
@@ -20114,7 +20114,7 @@
       "release_type": "Game",
       "developer": "",
       "publisher": "Done by Pan",
-      "description": "Cozy Archivist Simulator is a first-person organizing simulation game set in an archive. The player works with piles of document folders, reads filing instructions, and places files on shelves according to archive rules.\n\nThe gameplay focuses on sorting and arranging documents by parameters such as category, subcategory, date, number, and other filing criteria. Tasks include processing incoming boxes, finding requested files, checking records, cleaning up workspaces, correcting misplaced documents, and restoring order to archive rooms.\n\nThe game features Sandbox Mode with selectable levels and archive tasks, and Campaign Mode structured around a series of working days with different assignments.",
+      "description": "Step into the role of an archive clerk and bring order back to rooms filled with misplaced records. Unpack boxes, carry stacks of binders and books, follow the rules of the space, and put everything where it belongs.\n\nThe core gameplay stays consistent: sort archive materials, keep shelves in order, and work through the mess at your own pace. There are no upgrades, perks, or progression systems — all controls are available from the start.",
       "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu24.jpg",
       "store_links": [
         "https://store.steampowered.com/app/4454280"
@@ -24253,8 +24253,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 52.5,
-      "popularity_rank": 551,
+      "popularity_score": 52.6,
+      "popularity_rank": 550,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -24930,7 +24930,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 960,
+      "popularity_rank": 959,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -25170,7 +25170,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 437,
+      "popularity_rank": 432,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -25529,7 +25529,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 977,
+      "popularity_rank": 976,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -25730,7 +25730,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 966,
+      "popularity_rank": 965,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -27089,8 +27089,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 68.4,
-      "popularity_rank": 290,
+      "popularity_score": 68.3,
+      "popularity_rank": 291,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -29053,7 +29053,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 429,
+      "popularity_rank": 427,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -30480,7 +30480,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 978,
+      "popularity_rank": 977,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -30680,7 +30680,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 945,
+      "popularity_rank": 944,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -31088,7 +31088,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1024,
+      "popularity_rank": 1023,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -32531,8 +32531,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 52.3,
-      "popularity_rank": 555,
+      "popularity_score": 52.2,
+      "popularity_rank": 559,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -32650,7 +32650,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 58.8,
-      "popularity_rank": 448,
+      "popularity_rank": 447,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -33534,7 +33534,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1066,
+      "popularity_rank": 1065,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -34522,8 +34522,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 59.1,
-      "popularity_rank": 425,
+      "popularity_score": 59.0,
+      "popularity_rank": 437,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -35007,7 +35007,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 28.2,
-      "popularity_rank": 900,
+      "popularity_rank": 899,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -35460,7 +35460,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 996,
+      "popularity_rank": 995,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -35875,7 +35875,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 974,
+      "popularity_rank": 973,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -35984,7 +35984,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 993,
+      "popularity_rank": 992,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -37015,7 +37015,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1063,
+      "popularity_rank": 1062,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -37235,7 +37235,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 53.6,
-      "popularity_rank": 537,
+      "popularity_rank": 536,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_want_to_play": 3.135867742e-06,
@@ -37292,7 +37292,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 43.1,
-      "popularity_rank": 701,
+      "popularity_rank": 700,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_want_to_play": 2.090578494e-06,
@@ -38136,7 +38136,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1056,
+      "popularity_rank": 1055,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -39000,7 +39000,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 52.2,
-      "popularity_rank": 559,
+      "popularity_rank": 558,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -39953,7 +39953,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 956,
+      "popularity_rank": 955,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -40207,7 +40207,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 950,
+      "popularity_rank": 949,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -42106,7 +42106,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 431,
+      "popularity_rank": 428,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -43453,8 +43453,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 59.1,
-      "popularity_rank": 442,
+      "popularity_score": 59.0,
+      "popularity_rank": 444,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -43807,7 +43807,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1043,
+      "popularity_rank": 1042,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -43990,7 +43990,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 37.3,
+      "popularity_score": 37.2,
       "popularity_rank": 772,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -44982,7 +44982,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1052,
+      "popularity_rank": 1051,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -46498,7 +46498,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1030,
+      "popularity_rank": 1029,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -47807,7 +47807,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1067,
+      "popularity_rank": 1066,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -47852,7 +47852,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1023,
+      "popularity_rank": 1022,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -48738,7 +48738,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 66.5,
-      "popularity_rank": 313,
+      "popularity_rank": 312,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_want_to_play": 4.181156989e-06,
@@ -49246,7 +49246,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 52.3,
-      "popularity_rank": 557,
+      "popularity_rank": 556,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -49958,8 +49958,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 59.1,
-      "popularity_rank": 428,
+      "popularity_score": 59.0,
+      "popularity_rank": 438,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -50445,8 +50445,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 69.1,
-      "popularity_rank": 282,
+      "popularity_score": 69.0,
+      "popularity_rank": 283,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -51366,8 +51366,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 67.3,
-      "popularity_rank": 306,
+      "popularity_score": 67.4,
+      "popularity_rank": 305,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -51958,7 +51958,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1003,
+      "popularity_rank": 1002,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -52499,7 +52499,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1007,
+      "popularity_rank": 1006,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -53244,7 +53244,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1018,
+      "popularity_rank": 1017,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -53901,7 +53901,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 65.4,
-      "popularity_rank": 327,
+      "popularity_rank": 326,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.0892722832e-05,
@@ -54569,7 +54569,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1053,
+      "popularity_rank": 1052,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -54615,7 +54615,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1051,
+      "popularity_rank": 1050,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -55783,7 +55783,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 947,
+      "popularity_rank": 946,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -57919,7 +57919,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1041,
+      "popularity_rank": 1040,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -58322,7 +58322,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 961,
+      "popularity_rank": 960,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -58367,7 +58367,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1019,
+      "popularity_rank": 1018,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -59675,7 +59675,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 965,
+      "popularity_rank": 964,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -59765,8 +59765,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 58.9,
-      "popularity_rank": 446,
+      "popularity_score": 58.8,
+      "popularity_rank": 448,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -59985,8 +59985,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 43.1,
-      "popularity_rank": 700,
+      "popularity_score": 43.0,
+      "popularity_rank": 703,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -60229,7 +60229,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 975,
+      "popularity_rank": 974,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -61393,7 +61393,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 25.7,
-      "popularity_rank": 922,
+      "popularity_rank": 921,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -61480,7 +61480,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 435,
+      "popularity_rank": 430,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -61656,7 +61656,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 944,
+      "popularity_rank": 943,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -62362,8 +62362,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 72.1,
-      "popularity_rank": 254,
+      "popularity_score": 72.2,
+      "popularity_rank": 253,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -62730,7 +62730,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 976,
+      "popularity_rank": 975,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -63273,7 +63273,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1058,
+      "popularity_rank": 1057,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -63800,7 +63800,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1040,
+      "popularity_rank": 1039,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -64167,7 +64167,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 33.2,
+      "popularity_score": 33.1,
       "popularity_rank": 808,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -64588,7 +64588,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1010,
+      "popularity_rank": 1009,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -65361,7 +65361,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 35.8,
-      "popularity_rank": 790,
+      "popularity_rank": 789,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -65720,7 +65720,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1061,
+      "popularity_rank": 1060,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -65812,7 +65812,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 998,
+      "popularity_rank": 997,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -65902,8 +65902,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 72.8,
-      "popularity_rank": 242,
+      "popularity_score": 72.7,
+      "popularity_rank": 243,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -66781,7 +66781,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 988,
+      "popularity_rank": 987,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -67258,7 +67258,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 990,
+      "popularity_rank": 989,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -67418,7 +67418,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 951,
+      "popularity_rank": 950,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -67669,7 +67669,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 68.3,
-      "popularity_rank": 291,
+      "popularity_rank": 290,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -68561,7 +68561,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1062,
+      "popularity_rank": 1061,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -68843,7 +68843,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1004,
+      "popularity_rank": 1003,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -68937,7 +68937,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 973,
+      "popularity_rank": 972,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -69121,7 +69121,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1036,
+      "popularity_rank": 1035,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -70724,7 +70724,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 982,
+      "popularity_rank": 981,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -71297,7 +71297,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 980,
+      "popularity_rank": 979,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -71592,7 +71592,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1009,
+      "popularity_rank": 1008,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -72206,7 +72206,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 957,
+      "popularity_rank": 956,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -75388,7 +75388,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1016,
+      "popularity_rank": 1015,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -76618,7 +76618,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 28.7,
-      "popularity_rank": 893,
+      "popularity_rank": 892,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_want_to_play": 2.090578494e-06,
@@ -77121,7 +77121,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 969,
+      "popularity_rank": 968,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -77173,7 +77173,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "year",
       "release_date_label": "2026",
-      "first_release_date": "2026-12-02",
+      "first_release_date": "2026-12-10",
       "platform_releases": [
         {
           "platform": "PC",
@@ -78019,7 +78019,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 65.0,
-      "popularity_rank": 333,
+      "popularity_rank": 332,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_want_to_play": 5.226446236e-06,
@@ -78218,7 +78218,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1059,
+      "popularity_rank": 1058,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -78489,7 +78489,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1031,
+      "popularity_rank": 1030,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -78668,7 +78668,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 25.0,
+      "popularity_score": 24.9,
       "popularity_rank": 927,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -80093,7 +80093,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 984,
+      "popularity_rank": 983,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -80235,7 +80235,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 58.8,
-      "popularity_rank": 447,
+      "popularity_rank": 446,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -80329,7 +80329,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 35.8,
-      "popularity_rank": 789,
+      "popularity_rank": 788,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_want_to_play": 2.090578494e-06,
@@ -81728,7 +81728,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1014,
+      "popularity_rank": 1013,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -81879,7 +81879,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 972,
+      "popularity_rank": 971,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -82632,7 +82632,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 985,
+      "popularity_rank": 984,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -83623,7 +83623,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1021,
+      "popularity_rank": 1020,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -85271,7 +85271,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 953,
+      "popularity_rank": 952,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -86283,7 +86283,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "year",
       "release_date_label": "2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": "2027-12-31",
       "platform_releases": [
         {
           "platform": "PC",
@@ -86686,7 +86686,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1033,
+      "popularity_rank": 1032,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -87296,7 +87296,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1015,
+      "popularity_rank": 1014,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -87591,7 +87591,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 963,
+      "popularity_rank": 962,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -88751,8 +88751,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 59.1,
-      "popularity_rank": 439,
+      "popularity_score": 59.0,
+      "popularity_rank": 443,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -89163,8 +89163,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 53.7,
-      "popularity_rank": 536,
+      "popularity_score": 53.6,
+      "popularity_rank": 537,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -89349,7 +89349,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1026,
+      "popularity_rank": 1025,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -89445,7 +89445,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 43.0,
-      "popularity_rank": 702,
+      "popularity_rank": 701,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_want_to_play": 1.045289247e-06,
@@ -89837,7 +89837,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1045,
+      "popularity_rank": 1044,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -90890,7 +90890,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1001,
+      "popularity_rank": 1000,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -91015,7 +91015,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 943,
+      "popularity_rank": 942,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -91190,7 +91190,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 954,
+      "popularity_rank": 953,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -92828,7 +92828,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.0,
-      "popularity_rank": 444,
+      "popularity_rank": 440,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_want_to_play": 5.226446236e-06,
@@ -92919,7 +92919,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 959,
+      "popularity_rank": 958,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -94974,7 +94974,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 958,
+      "popularity_rank": 957,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -95874,7 +95874,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 970,
+      "popularity_rank": 969,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -96343,7 +96343,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 962,
+      "popularity_rank": 961,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -96405,7 +96405,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 981,
+      "popularity_rank": 980,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -96539,7 +96539,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1057,
+      "popularity_rank": 1056,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -97850,7 +97850,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 989,
+      "popularity_rank": 988,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -98081,8 +98081,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 83.2,
-      "popularity_rank": 135,
+      "popularity_score": 83.3,
+      "popularity_rank": 134,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -98392,7 +98392,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 74.1,
+      "popularity_score": 74.0,
       "popularity_rank": 229,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -98449,7 +98449,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 994,
+      "popularity_rank": 993,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -98636,8 +98636,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 28.5,
-      "popularity_rank": 897,
+      "popularity_score": 28.4,
+      "popularity_rank": 898,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -98945,7 +98945,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1002,
+      "popularity_rank": 1001,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -99267,7 +99267,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 54.7,
-      "popularity_rank": 493,
+      "popularity_rank": 492,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -100207,8 +100207,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 83.3,
-      "popularity_rank": 134,
+      "popularity_score": 83.2,
+      "popularity_rank": 135,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 6.964240944e-06,
@@ -101920,7 +101920,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1025,
+      "popularity_rank": 1024,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -102726,7 +102726,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 948,
+      "popularity_rank": 947,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -103151,7 +103151,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 964,
+      "popularity_rank": 963,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -103309,7 +103309,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 983,
+      "popularity_rank": 982,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -105331,7 +105331,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 61.2,
+      "popularity_score": 61.1,
       "popularity_rank": 396,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -106453,7 +106453,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1032,
+      "popularity_rank": 1031,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -107760,7 +107760,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 999,
+      "popularity_rank": 998,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -108035,7 +108035,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 65.4,
-      "popularity_rank": 328,
+      "popularity_rank": 327,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 6.964240944e-06,
@@ -108979,7 +108979,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 441,
+      "popularity_rank": 435,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -109406,7 +109406,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1048,
+      "popularity_rank": 1047,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -109451,7 +109451,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1000,
+      "popularity_rank": 999,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -109875,7 +109875,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1011,
+      "popularity_rank": 1010,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -110243,7 +110243,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 61.4,
+      "popularity_score": 61.3,
       "popularity_rank": 393,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -110432,7 +110432,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1060,
+      "popularity_rank": 1059,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -110830,7 +110830,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 15.6,
+      "popularity_score": 15.5,
       "popularity_rank": 1112,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -113217,8 +113217,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 28.7,
-      "popularity_rank": 891,
+      "popularity_score": 28.6,
+      "popularity_rank": 893,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -113307,7 +113307,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1054,
+      "popularity_rank": 1053,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -113631,7 +113631,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1049,
+      "popularity_rank": 1048,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -114188,7 +114188,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1008,
+      "popularity_rank": 1007,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -114320,7 +114320,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 987,
+      "popularity_rank": 986,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -115060,7 +115060,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 991,
+      "popularity_rank": 990,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -115988,7 +115988,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 19.9,
+      "popularity_score": 19.8,
       "popularity_rank": 1084,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -116354,7 +116354,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1027,
+      "popularity_rank": 1026,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -117130,7 +117130,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 28.7,
-      "popularity_rank": 892,
+      "popularity_rank": 891,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -117176,7 +117176,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1028,
+      "popularity_rank": 1027,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -117675,7 +117675,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 967,
+      "popularity_rank": 966,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -117987,7 +117987,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1055,
+      "popularity_rank": 1054,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -119780,7 +119780,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 946,
+      "popularity_rank": 945,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -120910,8 +120910,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 25.7,
-      "popularity_rank": 921,
+      "popularity_score": 25.6,
+      "popularity_rank": 922,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -122814,7 +122814,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1022,
+      "popularity_rank": 1021,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -123425,8 +123425,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 81.3,
-      "popularity_rank": 150,
+      "popularity_score": 81.2,
+      "popularity_rank": 151,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 6.964240944e-06,
@@ -123514,7 +123514,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 43.0,
-      "popularity_rank": 703,
+      "popularity_rank": 702,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -123561,7 +123561,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 45.6,
+      "popularity_score": 45.5,
       "popularity_rank": 635,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -130262,7 +130262,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1013,
+      "popularity_rank": 1012,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -130472,7 +130472,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1039,
+      "popularity_rank": 1038,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -130581,7 +130581,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1034,
+      "popularity_rank": 1033,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -134771,7 +134771,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 986,
+      "popularity_rank": 985,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -135134,7 +135134,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 67.3,
-      "popularity_rank": 305,
+      "popularity_rank": 306,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.3214136481e-05,
@@ -137196,7 +137196,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1044,
+      "popularity_rank": 1043,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -137249,7 +137249,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 72.8,
-      "popularity_rank": 243,
+      "popularity_rank": 242,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 6.964240944e-06,
@@ -137595,7 +137595,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 997,
+      "popularity_rank": 996,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -137695,7 +137695,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1042,
+      "popularity_rank": 1041,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -137796,7 +137796,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 968,
+      "popularity_rank": 967,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -139531,7 +139531,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 52.3,
-      "popularity_rank": 556,
+      "popularity_rank": 555,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -139781,7 +139781,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 436,
+      "popularity_rank": 431,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -140754,8 +140754,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 54.8,
-      "popularity_rank": 492,
+      "popularity_score": 54.7,
+      "popularity_rank": 493,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -140846,7 +140846,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 952,
+      "popularity_rank": 951,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -143074,8 +143074,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 59.1,
-      "popularity_rank": 432,
+      "popularity_score": 59.0,
+      "popularity_rank": 441,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -143843,7 +143843,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1012,
+      "popularity_rank": 1011,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -145540,7 +145540,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 992,
+      "popularity_rank": 991,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -146367,7 +146367,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 52.5,
-      "popularity_rank": 550,
+      "popularity_rank": 551,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_want_to_play": 5.226446236e-06,
@@ -147192,7 +147192,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 72.2,
-      "popularity_rank": 253,
+      "popularity_rank": 254,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 1.160706824e-05,
@@ -147667,7 +147667,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 426,
+      "popularity_rank": 425,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -148897,7 +148897,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 81.3,
-      "popularity_rank": 151,
+      "popularity_rank": 150,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 6.964240944e-06,
@@ -150238,7 +150238,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1038,
+      "popularity_rank": 1037,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -150520,7 +150520,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1046,
+      "popularity_rank": 1045,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -150613,8 +150613,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 65.0,
-      "popularity_rank": 332,
+      "popularity_score": 64.9,
+      "popularity_rank": 333,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 6.964240944e-06,
@@ -151115,7 +151115,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 440,
+      "popularity_rank": 434,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -151452,7 +151452,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 427,
+      "popularity_rank": 426,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -152446,7 +152446,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 43.8,
+      "popularity_score": 43.7,
       "popularity_rank": 653,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -152823,7 +152823,7 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 37.3,
+      "popularity_score": 37.2,
       "popularity_rank": 773,
       "popularity_status": "ranked",
       "popularity_signals": {
@@ -152869,7 +152869,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1050,
+      "popularity_rank": 1049,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -154648,7 +154648,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1035,
+      "popularity_rank": 1034,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -156338,8 +156338,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 66.6,
-      "popularity_rank": 312,
+      "popularity_score": 66.5,
+      "popularity_rank": 313,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -156809,7 +156809,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 995,
+      "popularity_rank": 994,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -160129,8 +160129,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 22.2,
-      "popularity_rank": 942,
+      "popularity_score": 22.1,
+      "popularity_rank": 1067,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -160455,7 +160455,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1065,
+      "popularity_rank": 1064,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -161026,7 +161026,7 @@
       "developer": "Meru Studios",
       "publisher": "Meru Studios",
       "description": "House of Debt is a first-person slot-machine roguelite. Ten years ago, at a crossroads, Kasbeel handed you a million in cash. Now the debt comes due, and he collects in Souls. Fill a hidden warehouse with slot machines, turn your winnings into Souls and pay on time. Ten payments, each heavier than the last; after each one, the office PC offers a favor that modifies a machine type's prizes for the rest of the run, and Kasbeel deals tarot at his alley table at night. Miss a payment and he takes you instead. Death empties the warehouse, but Debt Tokens, relics and unlocked machines stay. All wagers use fictional in-game resources; there is no real-money betting.",
-      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwsr.jpg",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe00a.jpg",
       "store_links": [
         "https://store.steampowered.com/app/5582610/House_of_Debt/"
       ],
@@ -162570,8 +162570,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 28.3,
-      "popularity_rank": 899,
+      "popularity_score": 28.2,
+      "popularity_rank": 900,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -163568,7 +163568,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 52.3,
-      "popularity_rank": 558,
+      "popularity_rank": 557,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -163798,7 +163798,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 69.1,
-      "popularity_rank": 283,
+      "popularity_rank": 282,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 6.964240944e-06,
@@ -167551,7 +167551,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 443,
+      "popularity_rank": 436,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -168238,7 +168238,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1017,
+      "popularity_rank": 1016,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -169849,8 +169849,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 59.1,
-      "popularity_rank": 430,
+      "popularity_score": 59.0,
+      "popularity_rank": 439,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -169895,7 +169895,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 949,
+      "popularity_rank": 948,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -169993,7 +169993,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1064,
+      "popularity_rank": 1063,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -170275,7 +170275,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1005,
+      "popularity_rank": 1004,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -170616,7 +170616,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 971,
+      "popularity_rank": 970,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -170761,7 +170761,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 433,
+      "popularity_rank": 429,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -170807,8 +170807,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 65.4,
-      "popularity_rank": 326,
+      "popularity_score": 65.3,
+      "popularity_rank": 328,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -173800,7 +173800,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 28.5,
-      "popularity_rank": 898,
+      "popularity_rank": 897,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_want_to_play": 2.090578494e-06,
@@ -176440,7 +176440,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 955,
+      "popularity_rank": 954,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -177248,7 +177248,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1047,
+      "popularity_rank": 1046,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -178081,7 +178081,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1006,
+      "popularity_rank": 1005,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -180135,7 +180135,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1037,
+      "popularity_rank": 1036,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -180661,8 +180661,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 59.1,
-      "popularity_rank": 434,
+      "popularity_score": 59.0,
+      "popularity_rank": 442,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -180726,8 +180726,8 @@
       ],
       "source": "IGDB",
       "status": "upcoming",
-      "popularity_score": 35.9,
-      "popularity_rank": 788,
+      "popularity_score": 35.8,
+      "popularity_rank": 790,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 4.642827296e-06,
@@ -181775,7 +181775,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 979,
+      "popularity_rank": 978,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -182347,7 +182347,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1029,
+      "popularity_rank": 1028,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -183286,7 +183286,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 59.1,
-      "popularity_rank": 438,
+      "popularity_rank": 433,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 9.285654592e-06,
@@ -183801,7 +183801,7 @@
       "source": "IGDB",
       "status": "upcoming",
       "popularity_score": 22.1,
-      "popularity_rank": 1020,
+      "popularity_rank": 1019,
       "popularity_status": "ranked",
       "popularity_signals": {
         "igdb_visits": 2.321413648e-06,
@@ -185214,6 +185214,207 @@
       "popularity_signals": {},
       "popularity_signal_count": 0,
       "first_release_date": "2027-01-15"
+    },
+    {
+      "id": "lan-rally-436737",
+      "igdb_id": 436737,
+      "title": "LAN Rally",
+      "release_date": "2027-01-01",
+      "release_date_status": "unverified",
+      "release_date_precision": "month",
+      "release_date_label": "Jan 2027",
+      "platforms": [
+        "Linux",
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-01",
+          "precision": "month",
+          "label": "Jan 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Linux",
+          "date": "2027-01-01",
+          "precision": "month",
+          "label": "Jan 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Racing",
+        "Indie",
+        "Arcade"
+      ],
+      "release_type": "Game",
+      "developer": "Oyzmo",
+      "publisher": "Oyzmo",
+      "description": "LAN Rally is an arcade racing game with car damage, built for playing together in the same room. Up to six players race in split screen on one PC, or up to 16 over a local network (LAN), with optional computer-driven opponents. Phones can be used as gamepads.\n\nCars dent, lose wheels and burn out, and a wrecked car is out of the race. Tracks range from dirt roads and farms to cities, snowy mountains and fjords, with jumps, shortcuts and roadside objects that can be smashed. Besides races and cups there are team flag runs, gate runs, escape runs from a flood, and a cops-and-robbers mode.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzz1.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5651530/LAN_Rally/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-01"
+    },
+    {
+      "id": "the-waking-ashes-436755",
+      "igdb_id": 436755,
+      "title": "The Waking Ashes",
+      "release_date": "2027-01-05",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 05, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-05",
+          "precision": "day",
+          "label": "Jan 05, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "",
+      "description": "The Waking Ashes is a momentum-driven space-flight FPS soulslike. Dash, teleport, bend time, and fly with full 6DoF control. Customize your build and upgrade your loadout to survive escalating enemy encounters and punishing boss battles across a dark fantasy, zero-gravity open world.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe009.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/3655430"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": null
+    },
+    {
+      "id": "recraie-434828",
+      "igdb_id": 434828,
+      "title": "ReCraie",
+      "release_date": "2027-01-22",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 22, 2027",
+      "platforms": [
+        "Linux",
+        "PC (Microsoft Windows)",
+        "Mac"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-22",
+          "precision": "day",
+          "label": "Jan 22, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Mac",
+          "date": "2027-01-22",
+          "precision": "day",
+          "label": "Jan 22, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Linux",
+          "date": "2027-01-22",
+          "precision": "day",
+          "label": "Jan 22, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Del Studio",
+      "publisher": "Del Studio",
+      "description": "Your goal is to clean 100,000 old school blackboards, alone or with up to three friends. Start by cleaning boards by hand, earn money, unlock upgrades, and gradually automate your factory. Discover new areas, experiment with machinery, and uncover the secrets hidden within the factory.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxuh.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5767280/ReCraie/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {
+        "igdb_visits": 6.964240944e-06
+      },
+      "popularity_signal_count": 1,
+      "first_release_date": "2027-01-22"
+    },
+    {
+      "id": "gnomeageddon-436748",
+      "igdb_id": 436748,
+      "title": "Gnomeageddon",
+      "release_date": "2027-02-16",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Feb 16, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-02-16",
+          "precision": "day",
+          "label": "Feb 16, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Dusk Wren",
+      "publisher": "",
+      "description": "Gnomeageddon is a cozy pixel-art incremental game about a gnome grove that grows, and grows, and grows. Knock acorns from a magic oak, hire gnomes to haul them home, and fill a living diorama with shakers, slingshots, catapults and squirrel cavalry. Build up the trunk, into the canopy and out into the wilds as day turns to sunset, night and something spookier. But the grove remembers every acorn you take: look after the land, or push your luck and watch it burn.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzzw.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5605020/Gnomeageddon/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-02-16"
     }
   ]
 }
