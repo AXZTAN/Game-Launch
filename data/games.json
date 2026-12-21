@@ -2,15 +2,15 @@
   "metadata": {
     "project": "Game Launch",
     "data_type": "mixed",
-    "last_updated": "2026-12-21T02:18:52+00:00",
+    "last_updated": "2026-12-21T09:07:18+00:00",
     "notice": "Catalogue information is refreshed from IGDB where available. Popularity scores compare games in this catalogue and are not official IGDB PopScore values.",
     "popularity_source": "IGDB popularity primitives",
     "popularity_method": "Weighted catalogue-relative percentiles; minimum two signals",
     "discovery_source": "IGDB",
     "discovery_records": 5000,
-    "catalogue_size": 3947,
+    "catalogue_size": 3953,
     "ranked_games": 1123,
-    "unranked_games": 2117
+    "unranked_games": 2122
   },
   "games": [
     {
@@ -165378,15 +165378,13 @@
       "cover_image": null,
       "store_links": [],
       "source": "IGDB",
-      "status": "upcoming",
+      "status": "released",
       "popularity_score": null,
       "popularity_rank": null,
       "popularity_status": "unranked",
-      "popularity_signals": {
-        "igdb_visits": 7.104324639e-06
-      },
-      "popularity_signal_count": 1,
-      "first_release_date": null
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2026-12-17"
     },
     {
       "id": "ultakia-352735",
@@ -186622,6 +186620,273 @@
         "igdb_want_to_play": 1.043554849e-06
       },
       "popularity_signal_count": 1,
+      "first_release_date": null
+    },
+    {
+      "id": "rug-restorer-435688",
+      "igdb_id": 435688,
+      "title": "Rug Restorer",
+      "release_date": "2027-01-13",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 13, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-13",
+          "precision": "day",
+          "label": "Jan 13, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Simulator"
+      ],
+      "release_type": "Game",
+      "developer": "Visent Games",
+      "publisher": "",
+      "description": "Bring tired rugs back to life in a cozy first-person restoration sim. Wash away grime, repair worn fibers, and run your own workshop beside a Polish neighborhood bazaar. Take on new jobs, upgrade your tools, and make the space your own.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyqf.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/4904440/Rug_Restorer/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {
+        "igdb_visits": 7.104324639e-06
+      },
+      "popularity_signal_count": 1,
+      "first_release_date": "2027-01-13"
+    },
+    {
+      "id": "send-more-squires-437268",
+      "igdb_id": 437268,
+      "title": "Send More Squires",
+      "release_date": "2027-01-27",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 27, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)",
+        "Mac"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-27",
+          "precision": "day",
+          "label": "Jan 27, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Mac",
+          "date": "2027-01-27",
+          "precision": "day",
+          "label": "Jan 27, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Strategy",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "",
+      "description": "The King has been captured by another kingdom, and every letter ends the same way: \"Send more squires.\" Train your squires, conquer region after region in an endless march, gather loot to grow your kingdom, and rescue His Majesty!",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0k9.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5587680"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-27"
+    },
+    {
+      "id": "ouju-isle-of-the-accursed-412375",
+      "igdb_id": 412375,
+      "title": "Ouju: Isle of the Accursed",
+      "release_date": "2027-02-16",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Feb 16, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-02-16",
+          "precision": "day",
+          "label": "Feb 16, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Adventure",
+        "Visual Novel"
+      ],
+      "release_type": "Game",
+      "developer": "CLOCKUP",
+      "publisher": "Shiravune",
+      "description": "In the Seto Inland Sea lies Sarubotoke, a cursed remote island. Each after their own goals, a mismatched group of four men and women make their way to this strange isle as the curtain rises on a tale of crime, murder, and curses.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmjj.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/4532260"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-02-16"
+    },
+    {
+      "id": "marschwerk-tug-of-war-strategy-437286",
+      "igdb_id": 437286,
+      "title": "Marschwerk: Tug of War Strategy",
+      "release_date": "2027-03-01",
+      "release_date_status": "unverified",
+      "release_date_precision": "month",
+      "release_date_label": "Mar 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-03-01",
+          "precision": "month",
+          "label": "Mar 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Strategy",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "Cluby Games",
+      "description": "Tug-of-war strategy for up to 6 players. You build, your army fights: place spawners, pick the units they train and upgrade them to counter your enemy. Push the front down the lanes, capture crossings for new units, cast spells and break their keep. 3v3 online, skirmish vs bots, campaign.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0kk.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5342350/Marschwerk_Tug_of_War_Strategy/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-03-01"
+    },
+    {
+      "id": "srd-slightly-random-dungeons-437140",
+      "igdb_id": 437140,
+      "title": "SRD: Slightly Random Dungeons",
+      "release_date": "2027-03-04",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Mar 04, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-03-04",
+          "precision": "day",
+          "label": "Mar 04, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Strategy",
+        "Turn-based strategy (TBS)",
+        "Tactical",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Slightly Random Studios",
+      "publisher": "Slightly Random Studios",
+      "description": "Roll initiative! Create your own party of 4 quarrelsome mercenaries and play solo or co-op in this turn-based tactical RPG based on the 5e rules (SRD 5.2.1). March forth through the adventures of the Guilds & Gutters campaign, or be the GM: command 300+ monsters and torment your friends.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0gz.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5029420/SRD_Slightly_Random_Dungeons/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-03-04"
+    },
+    {
+      "id": "slide-or-fry-437186",
+      "igdb_id": 437186,
+      "title": "Slide or Fry",
+      "release_date": "2027-03-25",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Mar 25, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-03-25",
+          "precision": "day",
+          "label": "Mar 25, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Platform",
+        "Adventure",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Ring Forge",
+      "publisher": "Ring Forge",
+      "description": "Slide or Fry is a 3D platformer for one to four players. Players guide polar bears across icy paths above lava, avoid traps and fight bosses. In online co-op, a chain links the bears, allowing them to pull each other to safety, hit enemies and activate switches. Four players form two chained pairs, while solo players navigate the courses without a chain.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0i0.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5312180/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
       "first_release_date": null
     }
   ]
