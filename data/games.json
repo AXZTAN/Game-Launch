@@ -2,15 +2,15 @@
   "metadata": {
     "project": "Game Launch",
     "data_type": "mixed",
-    "last_updated": "2026-12-24T03:27:00+00:00",
+    "last_updated": "2026-12-24T11:40:34+00:00",
     "notice": "Catalogue information is refreshed from IGDB where available. Popularity scores compare games in this catalogue and are not official IGDB PopScore values.",
     "popularity_source": "IGDB popularity primitives",
     "popularity_method": "Weighted catalogue-relative percentiles; minimum two signals",
     "discovery_source": "IGDB",
     "discovery_records": 5000,
-    "catalogue_size": 4026,
+    "catalogue_size": 4033,
     "ranked_games": 1131,
-    "unranked_games": 2132
+    "unranked_games": 2139
   },
   "games": [
     {
@@ -54246,6 +54246,7 @@
       ],
       "genre": [
         "Shooter",
+        "Strategy",
         "Adventure",
         "Indie"
       ],
@@ -57036,7 +57037,7 @@
       "developer": "",
       "publisher": "",
       "description": "A stylized top-down 3D bartender simulator. Your task is to quickly make cocktails & drinks according to recipes in a given time. Success depends on tactics, space planning and your adaptation speed. Ready for the challenge? Then grab your shaker and shake!",
-      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9fxk.jpg",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1ot.jpg",
       "store_links": [
         "https://store.steampowered.com/app/3113670"
       ],
@@ -190398,10 +190399,10 @@
         "Indie"
       ],
       "release_type": "Game",
-      "developer": "",
-      "publisher": "",
+      "developer": "Gnova Studio",
+      "publisher": "Gnova Studio",
       "description": "Hamstrr: Run & Roam is a hamster life sim in which the player adopts a hamster and cares for it in real time. It features 81 mini-games, 50 floors of Super Squeak Ball, hutch building with over 2,000 parts, and a hamster companion that lives on the desktop.",
-      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1ng.jpg",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1nt.jpg",
       "store_links": [
         "https://store.steampowered.com/app/5789270/Hamstrr_Run_Roam/"
       ],
@@ -190456,6 +190457,311 @@
       },
       "popularity_signal_count": 1,
       "first_release_date": "2027-02-11"
+    },
+    {
+      "id": "that-s-against-company-policy-436526",
+      "igdb_id": 436526,
+      "title": "That’s Against Company Policy",
+      "release_date": "2026-12-29",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Dec 29, 2026",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2026-12-29",
+          "precision": "day",
+          "label": "Dec 29, 2026",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Visual Novel"
+      ],
+      "release_type": "Game",
+      "developer": "Waving",
+      "publisher": "",
+      "description": "",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzr1.jpg",
+      "store_links": [],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2026-12-29"
+    },
+    {
+      "id": "mcw-play-438301",
+      "igdb_id": 438301,
+      "title": "MCW Play",
+      "release_date": "2026-12-31",
+      "release_date_status": "unverified",
+      "release_date_precision": "year",
+      "release_date_label": "2026",
+      "platforms": [
+        "Web browser"
+      ],
+      "platform_releases": [
+        {
+          "platform": "Web browser",
+          "date": "2026-12-31",
+          "precision": "year",
+          "label": "2026",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Turn-based strategy (TBS)",
+        "Card & Board Game"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "",
+      "description": "MCW Play is a digital collectible card game built from Meta Card World, a fantasy novel series in which every card holds a soul, and the cards in the game are those souls. Players open packs, fill the album of the first set, The Seal, and duel with the cards they collect. The odds of every rarity are listed before a pack is opened, and every card a player pulls is a signed digital copy with its own serial number.\n\nDuels are played by two players on five lanes, with energy that grows each turn. The game has story rivals from the book, ranked matches and duels against a friend, and it runs in the browser on desktop and phone.",
+      "cover_image": null,
+      "store_links": [],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": null
+    },
+    {
+      "id": "clogfather-438279",
+      "igdb_id": 438279,
+      "title": "Clogfather",
+      "release_date": "2027-01-01",
+      "release_date_status": "unverified",
+      "release_date_precision": "month",
+      "release_date_label": "Jan 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-01",
+          "precision": "month",
+          "label": "Jan 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Simulator",
+        "Strategy",
+        "Pinball",
+        "Indie",
+        "Arcade"
+      ],
+      "release_type": "Game",
+      "developer": "JupiterTheWarlock",
+      "publisher": "JupiterTheWarlock",
+      "description": "Clogfather is a single-player incremental pinball game. Players move a cleaner along the rim of a sewer shaft and aim a steady stream of marbles. Shots bounce off walls and pass through devices that split them into volleys. Copper and monster parts collected during each shift pay for permanent upgrades and new town facilities.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1ox.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5497410/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-01"
+    },
+    {
+      "id": "queue-crew-a-co-op-theme-park-game-438298",
+      "igdb_id": 438298,
+      "title": "Queue Crew: A Co-op Theme Park Game",
+      "release_date": "2027-01-12",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 12, 2027",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PlayStation 5",
+          "date": "2027-01-12",
+          "precision": "day",
+          "label": "Jan 12, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Pigeon-G",
+      "publisher": "Pigeon-G",
+      "description": "Local co-op theme park management for 1 to 4 players, fully playable solo. Sell tickets at the window, jump into the ride booths to make them run faster, collect the coins that pile up next to each ride and spend the takings on new rides, stalls and workers. The park starts as a dark empty lot with a second-hand carousel and grows zone by zone, with a megacoaster waiting at the far end.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1pn.jpg",
+      "store_links": [
+        "https://store.playstation.com/en-us/concept/10021762"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-12"
+    },
+    {
+      "id": "doobak-438268",
+      "igdb_id": 438268,
+      "title": "DOOBAK",
+      "release_date": "2027-01-21",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 21, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-21",
+          "precision": "day",
+          "label": "Jan 21, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Adventure",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Silly Crow",
+      "publisher": "Silly Crow",
+      "description": "DOOBAK is a first-person adventure for one to four players. After sleeping through an evacuation, the characters wake up in a village buried under snow. Players dig tunnels between houses to find food, tools, and fuel. They can stay together or split up and coordinate by radio. To send a distress signal, they must find the evacuation point, repair its generator, and refuel it.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1of.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/4425090/DOOBAK/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-21"
+    },
+    {
+      "id": "crown-of-dice-438299",
+      "igdb_id": 438299,
+      "title": "Crown of Dice",
+      "release_date": "2027-01-26",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 26, 2027",
+      "platforms": [
+        "Linux",
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-26",
+          "precision": "day",
+          "label": "Jan 26, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Linux",
+          "date": "2027-01-26",
+          "precision": "day",
+          "label": "Jan 26, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Strategy",
+        "Indie",
+        "Card & Board Game"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "",
+      "description": "Crown of Dice is a dice-rolling roguelike about managing a medieval kingdom where your six provinces—Farmland, Coast, Forest, Mine, Mountains, and Capital—are represented by dice. Roll and combine them to earn gold, meet seasonal treasury goals, choose Autumn edicts, and pay annual upkeep across eight Years of crises and debts until Death arrives for the crown.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1pq.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5679220/Crown_of_Dice/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-26"
+    },
+    {
+      "id": "bust-knight-21-438288",
+      "igdb_id": 438288,
+      "title": "Bust Knight 21",
+      "release_date": "2027-03-01",
+      "release_date_status": "unverified",
+      "release_date_precision": "month",
+      "release_date_label": "Mar 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-03-01",
+          "precision": "month",
+          "label": "Mar 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Strategy",
+        "Adventure",
+        "Indie",
+        "Card & Board Game"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "",
+      "description": "Bust Knight 21 is A Dark Medieval Push-Your-Luck\nRoguelike Deckbuilder.\n\nPush your stats to 21. Outspeed your foes.\nSurvive the fatigue clock.\n\nTurn-based, PVE, Card Game influenced by the \"Bust\" mechanic of BlackJack. Each turn, draw up to 4 cards and then resolve your turn to deal damage or defend. Build your Deck to match your playstyle. Defeat enemies in Story or Roguelike mode to unlock new cards.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1pe.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5554970/Bust_Knight_21/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-03-01"
     }
   ]
 }
