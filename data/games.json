@@ -2,15 +2,15 @@
   "metadata": {
     "project": "Game Launch",
     "data_type": "mixed",
-    "last_updated": "2026-12-31T15:26:16+00:00",
+    "last_updated": "2026-12-31T21:56:45+00:00",
     "notice": "Catalogue information is refreshed from IGDB where available. Popularity scores compare games in this catalogue and are not official IGDB PopScore values.",
     "popularity_source": "IGDB popularity primitives",
     "popularity_method": "Weighted catalogue-relative percentiles; minimum two signals",
     "discovery_source": "IGDB",
     "discovery_records": 5000,
-    "catalogue_size": 5741,
+    "catalogue_size": 5747,
     "ranked_games": 1825,
-    "unranked_games": 3085
+    "unranked_games": 3089
   },
   "games": [
     {
@@ -21137,7 +21137,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "day",
       "release_date_label": "Dec 17, 2026",
-      "first_release_date": "2026-12-17",
+      "first_release_date": "2026-12-16",
       "platform_releases": [
         {
           "platform": "PC",
@@ -31007,7 +31007,7 @@
       "popularity_signal_count": 1,
       "release_date_precision": "year",
       "release_date_label": "2026",
-      "first_release_date": null,
+      "first_release_date": "2026-12-31",
       "platform_releases": [
         {
           "platform": "PC",
@@ -62125,7 +62125,7 @@
       "popularity_signal_count": 1,
       "release_date_precision": "year",
       "release_date_label": "2026",
-      "first_release_date": null,
+      "first_release_date": "2026-12-31",
       "platform_releases": [
         {
           "platform": "PC",
@@ -78687,7 +78687,7 @@
         "https://store.steampowered.com/app/4295860/"
       ],
       "source": "IGDB",
-      "status": "upcoming",
+      "status": "released",
       "popularity_score": null,
       "popularity_rank": null,
       "popularity_status": "unranked",
@@ -78695,7 +78695,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": "2026-11-15",
       "platform_releases": [
         {
           "platform": "PC",
@@ -91868,7 +91868,7 @@
       "id": "returnless-404495",
       "igdb_id": 404495,
       "title": "Returnless",
-      "release_date": "2026-12-31",
+      "release_date": "2027-02-11",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)"
@@ -91880,8 +91880,8 @@
       "release_type": "Game",
       "developer": "Dragan Maric",
       "publisher": "Dragan Maric",
-      "description": "Eyeball Gun is your weapon. Use it to fight shadow enemies, manipulate time, and escape a city consumed by black fog - no pause, no checkpoints. Progress is saved at the end of a run.",
-      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6f4.jpg",
+      "description": "Escape an unstoppable fog, fight hostile creatures, and explore a mysterious world in search of a crystal to save your sister, Iris. With only two hours left, collect resources, level up, and unlock your full potential to face the Demiurge.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe44m.jpg",
       "store_links": [
         "https://store.steampowered.com/app/3349290"
       ],
@@ -91894,15 +91894,15 @@
         "igdb_visits": 6.419158192e-06
       },
       "popularity_signal_count": 1,
-      "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_precision": "day",
+      "release_date_label": "Feb 11, 2027",
+      "first_release_date": "2027-02-11",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2026-12-31",
-          "precision": "quarter",
-          "label": "Q4 2026",
+          "date": "2027-02-11",
+          "precision": "day",
+          "label": "Feb 11, 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -95357,7 +95357,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": null,
       "platform_releases": [
         {
           "platform": "PC",
@@ -95765,7 +95765,7 @@
       "id": "shatterfarms-406434",
       "igdb_id": 406434,
       "title": "Shatterfarms",
-      "release_date": "2026-12-31",
+      "release_date": "2027-03-31",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)"
@@ -95778,7 +95778,7 @@
       "developer": "",
       "publisher": "",
       "description": "Farm. Forage. Fight. Shatterfarms is a first-person farmcore roguelike where you'll scavenge and fight through the calamity, while cultivating a mysterious farm to survive and grow stronger. Creatures are untamed, magic unstable, and horrors unimaginable. Welcome to Shatterfarms.",
-      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8rz.jpg",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe440.jpg",
       "store_links": [
         "https://store.steampowered.com/app/3045340"
       ],
@@ -95792,14 +95792,14 @@
       },
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_label": "Q1 2027",
+      "first_release_date": "2027-03-31",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2026-12-31",
+          "date": "2027-03-31",
           "precision": "quarter",
-          "label": "Q4 2026",
+          "label": "Q1 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -98769,7 +98769,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": null,
       "platform_releases": [
         {
           "platform": "PC",
@@ -98883,7 +98883,7 @@
       "release_type": "Game",
       "developer": "",
       "publisher": "",
-      "description": "Manage your own dwarven mine. Give orders to miners excavating ore and builders providing them with ladders to get deeper and deeper into the underground. Mine iron, copper and even mithrill to satisfy the needs of the dwarven kingdom for the price of a single coffee.",
+      "description": "Manage your own dwarven mine. Hire different dwarven specialists and dig, melt or explode the rocks to get your hands on iron, copper and even mithrill. Endlessly upgrade your forces in this incremental game trying to answer a question - how deep can the dwarves really dig?",
       "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobhxj.jpg",
       "store_links": [
         "https://store.steampowered.com/app/4312030"
@@ -98899,7 +98899,7 @@
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": "2027-12-31",
       "platform_releases": [
         {
           "platform": "PC",
@@ -99683,7 +99683,7 @@
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": null,
       "platform_releases": [
         {
           "platform": "PC",
@@ -101117,7 +101117,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": null,
       "platform_releases": [
         {
           "platform": "PC",
@@ -101723,7 +101723,7 @@
       "id": "separator-411718",
       "igdb_id": 411718,
       "title": "Separator",
-      "release_date": "2026-12-31",
+      "release_date": "2027-02-01",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)",
@@ -101735,10 +101735,10 @@
         "Visual Novel"
       ],
       "release_type": "Game",
-      "developer": "",
-      "publisher": "",
+      "developer": "LehanFox",
+      "publisher": "LehanFox",
       "description": "Separator is a short nonlinear visual novel in the psychological horror genre, inspired by modern occultism and beliefs surrounding mysticism.",
-      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclkz.jpg",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe43r.jpg",
       "store_links": [
         "https://store.steampowered.com/app/4784260"
       ],
@@ -101749,23 +101749,23 @@
       "popularity_status": "unranked",
       "popularity_signals": {},
       "popularity_signal_count": 0,
-      "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_precision": "day",
+      "release_date_label": "Feb 01, 2027",
+      "first_release_date": "2027-02-01",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2026-12-31",
-          "precision": "quarter",
-          "label": "Q4 2026",
+          "date": "2027-02-01",
+          "precision": "day",
+          "label": "Feb 01, 2027",
           "confidence": "unverified",
           "source": "IGDB"
         },
         {
           "platform": "Mac",
-          "date": "2026-12-31",
-          "precision": "quarter",
-          "label": "Q4 2026",
+          "date": "2027-02-01",
+          "precision": "day",
+          "label": "Feb 01, 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -106310,7 +106310,7 @@
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": "2027-12-31",
       "platform_releases": [
         {
           "platform": "PC",
@@ -109578,7 +109578,7 @@
       "id": "interviolence-387818",
       "igdb_id": 387818,
       "title": "InterViolence",
-      "release_date": "2027-03-31",
+      "release_date": "2027-06-30",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)",
@@ -109592,7 +109592,7 @@
       "release_type": "Game",
       "developer": "Mado",
       "publisher": "Mado",
-      "description": "Wander through a secret lair. Help a young supervillain move out of his lifelong home. Think about your past, and his uncertain future. The third entry in the Violence series.",
+      "description": "Help a teenage supervillain move out of his one and only home. Mop spills, pack clothes and disarm lethal machines. Think about your past, and his uncertain future. A short RPGMaker visual novel about nostalgia, grief, and the things you miss when they're gone forever.",
       "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobe8t.jpg",
       "store_links": [
         "https://store.steampowered.com/app/4225110"
@@ -109607,22 +109607,22 @@
       },
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
-      "release_date_label": "Q1 2027",
-      "first_release_date": "2027-03-31",
+      "release_date_label": "Q2 2027",
+      "first_release_date": "2027-06-30",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2027-03-31",
+          "date": "2027-06-30",
           "precision": "quarter",
-          "label": "Q1 2027",
+          "label": "Q2 2027",
           "confidence": "unverified",
           "source": "IGDB"
         },
         {
           "platform": "Mac",
-          "date": "2027-03-31",
+          "date": "2027-06-30",
           "precision": "quarter",
-          "label": "Q1 2027",
+          "label": "Q2 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -109678,7 +109678,7 @@
       "id": "ips-13-all-signals-lost-369012",
       "igdb_id": 369012,
       "title": "IPS 13: All Signals Lost",
-      "release_date": "2026-12-31",
+      "release_date": "2027-07-01",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)"
@@ -109704,15 +109704,15 @@
         "igdb_want_to_play": 1.034258788e-06
       },
       "popularity_signal_count": 1,
-      "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_precision": "month",
+      "release_date_label": "Jul 2027",
+      "first_release_date": "2027-07-01",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2026-12-31",
-          "precision": "quarter",
-          "label": "Q4 2026",
+          "date": "2027-07-01",
+          "precision": "month",
+          "label": "Jul 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -110129,7 +110129,7 @@
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": null,
       "platform_releases": [
         {
           "platform": "PC",
@@ -110601,7 +110601,7 @@
       "id": "the-postman-cometh-391492",
       "igdb_id": 391492,
       "title": "The Postman Cometh",
-      "release_date": "2026-12-31",
+      "release_date": "2027-06-30",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)",
@@ -110629,22 +110629,22 @@
       },
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_label": "Q2 2027",
+      "first_release_date": "2027-06-30",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2026-12-31",
+          "date": "2027-06-30",
           "precision": "quarter",
-          "label": "Q4 2026",
+          "label": "Q2 2027",
           "confidence": "unverified",
           "source": "IGDB"
         },
         {
           "platform": "Mac",
-          "date": "2026-12-31",
+          "date": "2027-06-30",
           "precision": "quarter",
-          "label": "Q4 2026",
+          "label": "Q2 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -110684,7 +110684,7 @@
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": null,
       "platform_releases": [
         {
           "platform": "Mac",
@@ -111289,7 +111289,7 @@
       "id": "elandrake-421837",
       "igdb_id": 421837,
       "title": "Elandrake",
-      "release_date": "2026-12-31",
+      "release_date": "2027-03-31",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)",
@@ -111303,8 +111303,8 @@
       "release_type": "Game",
       "developer": "Luke Reilly",
       "publisher": "Luke Reilly",
-      "description": "Elandrake is an incremental, twin-stick shooter game where you protect a cosmic entity as it emerges from another reality. Consume matter to gain abilities and use them to blast fleets back to where they came from!",
-      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod2cm.jpg",
+      "description": "Consume matter and unlock new abilities as you defend a cosmic entity from relentless waves of fleets while she emerges from another reality in this incremental twin-stick shooter.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe430.jpg",
       "store_links": [
         "https://store.steampowered.com/app/4992600"
       ],
@@ -111319,22 +111319,22 @@
       },
       "popularity_signal_count": 2,
       "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_label": "Q1 2027",
+      "first_release_date": "2027-03-31",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2026-12-31",
+          "date": "2027-03-31",
           "precision": "quarter",
-          "label": "Q4 2026",
+          "label": "Q1 2027",
           "confidence": "unverified",
           "source": "IGDB"
         },
         {
           "platform": "Mac",
-          "date": "2026-12-31",
+          "date": "2027-03-31",
           "precision": "quarter",
-          "label": "Q4 2026",
+          "label": "Q1 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -111829,7 +111829,7 @@
       "id": "lone-lines-rpg-422397",
       "igdb_id": 422397,
       "title": "Lone Lines: RPG",
-      "release_date": "2027-01-04",
+      "release_date": "2027-01-14",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)",
@@ -111838,15 +111838,13 @@
       "genre": [
         "Racing",
         "Role-playing (RPG)",
-        "Simulator",
-        "Adventure",
         "Indie"
       ],
       "release_type": "Game",
       "developer": "XYN Games",
       "publisher": "XYN Games",
-      "description": "Roguelite RPG set between a shifting desert and the flipside of a grim dark future. Explore the world in the body of the Pilot, command a living, katana-wielding Rover, and forge your own path through a non-linear story. Fight, level up, and make choices where absolutely everything is on the line.",
-      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod3a0.jpg",
+      "description": "An atmospheric 3D roguelike on wheels that will change the way you think about games. The Dead World is unfair to the fragile rover and the pilot connected to it. Rejoice, suffer, level up, and dive deeper into the universe of After Everything.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe42t.jpg",
       "store_links": [
         "https://store.steampowered.com/app/4699220"
       ],
@@ -111860,22 +111858,22 @@
       },
       "popularity_signal_count": 1,
       "release_date_precision": "day",
-      "release_date_label": "Jan 04, 2027",
-      "first_release_date": "2027-01-04",
+      "release_date_label": "Jan 14, 2027",
+      "first_release_date": "2027-01-14",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2027-01-04",
+          "date": "2027-01-14",
           "precision": "day",
-          "label": "Jan 04, 2027",
+          "label": "Jan 14, 2027",
           "confidence": "unverified",
           "source": "IGDB"
         },
         {
           "platform": "Linux",
-          "date": "2027-01-04",
+          "date": "2027-01-14",
           "precision": "day",
-          "label": "Jan 04, 2027",
+          "label": "Jan 14, 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -112040,7 +112038,7 @@
       "id": "psycorp-422677",
       "igdb_id": 422677,
       "title": "Psycorp",
-      "release_date": "2026-12-31",
+      "release_date": "2027-03-31",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)"
@@ -112065,14 +112063,14 @@
       "popularity_signals": {},
       "popularity_signal_count": 0,
       "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_label": "Q1 2027",
+      "first_release_date": "2027-03-31",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2026-12-31",
+          "date": "2027-03-31",
           "precision": "quarter",
-          "label": "Q4 2026",
+          "label": "Q1 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -112988,7 +112986,7 @@
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": null,
       "platform_releases": [
         {
           "platform": "PC",
@@ -114653,7 +114651,7 @@
       "id": "war-of-banners-365049",
       "igdb_id": 365049,
       "title": "War of Banners",
-      "release_date": "2026-12-31",
+      "release_date": "2027-04-06",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)"
@@ -114683,15 +114681,15 @@
         "steam_wishlisted_upcoming": 0.000302146668445
       },
       "popularity_signal_count": 2,
-      "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_precision": "day",
+      "release_date_label": "Apr 06, 2027",
+      "first_release_date": "2027-04-06",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2026-12-31",
-          "precision": "quarter",
-          "label": "Q4 2026",
+          "date": "2027-04-06",
+          "precision": "day",
+          "label": "Apr 06, 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -114701,7 +114699,7 @@
       "id": "slendyjan-393760",
       "igdb_id": 393760,
       "title": "Slendyjan",
-      "release_date": "2026-12-31",
+      "release_date": "2027-01-01",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)"
@@ -114727,15 +114725,15 @@
         "igdb_visits": 2.139719397e-06
       },
       "popularity_signal_count": 1,
-      "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_precision": "month",
+      "release_date_label": "Jan 2027",
+      "first_release_date": null,
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2026-12-31",
-          "precision": "quarter",
-          "label": "Q4 2026",
+          "date": "2027-01-01",
+          "precision": "month",
+          "label": "Jan 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -114774,7 +114772,7 @@
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": null,
       "platform_releases": [
         {
           "platform": "PC",
@@ -114790,7 +114788,7 @@
       "id": "inner-eko-422724",
       "igdb_id": 422724,
       "title": "Inner Eko",
-      "release_date": "2026-12-31",
+      "release_date": "2027-03-31",
       "release_date_status": "unverified",
       "platforms": [
         "Linux",
@@ -114820,30 +114818,30 @@
       },
       "popularity_signal_count": 1,
       "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_label": "Q1 2027",
+      "first_release_date": "2027-03-31",
       "platform_releases": [
         {
           "platform": "Linux",
-          "date": "2026-12-31",
+          "date": "2027-03-31",
           "precision": "quarter",
-          "label": "Q4 2026",
+          "label": "Q1 2027",
           "confidence": "unverified",
           "source": "IGDB"
         },
         {
           "platform": "Mac",
-          "date": "2026-12-31",
+          "date": "2027-03-31",
           "precision": "quarter",
-          "label": "Q4 2026",
+          "label": "Q1 2027",
           "confidence": "unverified",
           "source": "IGDB"
         },
         {
           "platform": "PC",
-          "date": "2026-12-31",
+          "date": "2027-03-31",
           "precision": "quarter",
-          "label": "Q4 2026",
+          "label": "Q1 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -116258,7 +116256,7 @@
       "popularity_signal_count": 2,
       "release_date_precision": "quarter",
       "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "first_release_date": null,
       "platform_releases": [
         {
           "platform": "Linux",
@@ -116290,7 +116288,7 @@
       "id": "leaky-business-397739",
       "igdb_id": 397739,
       "title": "Leaky Business",
-      "release_date": "2026-12-31",
+      "release_date": "2027-01-01",
       "release_date_status": "unverified",
       "platforms": [
         "PC (Microsoft Windows)"
@@ -116315,15 +116313,15 @@
       "popularity_status": "unranked",
       "popularity_signals": {},
       "popularity_signal_count": 0,
-      "release_date_precision": "quarter",
-      "release_date_label": "Q4 2026",
-      "first_release_date": "2026-12-31",
+      "release_date_precision": "month",
+      "release_date_label": "Jan 2027",
+      "first_release_date": "2027-01-01",
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2026-12-31",
-          "precision": "quarter",
-          "label": "Q4 2026",
+          "date": "2027-01-01",
+          "precision": "month",
+          "label": "Jan 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -143339,7 +143337,7 @@
       "developer": "Keith Sammut",
       "publisher": "Keith Sammut",
       "description": "A Goofy 2D Nubby-like featuring Monsters, Shooting, Explosions. There are a total of 8 different areas and their contents are procedurally generated each time they are played. The game can be played Solo, but it also supports Multiplayer PVP, Co-op, Level building and sharing.",
-      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod500.jpg",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe41q.jpg",
       "store_links": [],
       "source": "IGDB",
       "status": "released",
@@ -143350,7 +143348,7 @@
       "popularity_signal_count": 0,
       "release_date_precision": "day",
       "release_date_label": "Feb 28, 2027",
-      "first_release_date": "2027-02-28"
+      "first_release_date": "2026-12-16"
     },
     {
       "id": "flearun-423824",
@@ -150287,7 +150285,9 @@
       "release_date_label": "Q2 2027",
       "platforms": [
         "PC (Microsoft Windows)",
-        "PlayStation 5"
+        "PlayStation 5",
+        "Nintendo Switch 2",
+        "Nintendo Switch"
       ],
       "platform_releases": [
         {
@@ -196118,8 +196118,8 @@
         "Indie"
       ],
       "release_type": "Game",
-      "developer": "",
-      "publisher": "",
+      "developer": "Keeplr",
+      "publisher": "HeadArrow",
       "description": "Sort and deliver up to 3,000 objects in 1940s New York. Read addresses, fill district carts and load the van, then post letters into lobby mailboxes and carry parcels to apartment doors. Earn upgrades in Cozy mode or race the clock in Hardcore.",
       "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codym0.jpg",
       "store_links": [
@@ -209675,8 +209675,8 @@
         "Indie"
       ],
       "release_type": "Game",
-      "developer": "",
-      "publisher": "",
+      "developer": "Keeplr",
+      "publisher": "HeadArrow",
       "description": "A cozy first-person organizing simulator in a frontier post office. Sort up to 4,845 letters and parcels by stamp and surname, fill every pigeonhole, and unlock helpful skills. Restore order at your own pace in Cozy mode, or race the clock in Hardcore.",
       "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxvb.jpg",
       "store_links": [
@@ -211854,13 +211854,13 @@
         "https://store.steampowered.com/app/5667110/Lumendra/"
       ],
       "source": "IGDB",
-      "status": "upcoming",
+      "status": "released",
       "popularity_score": null,
       "popularity_rank": null,
       "popularity_status": "unranked",
       "popularity_signals": {},
       "popularity_signal_count": 0,
-      "first_release_date": "2026-12-31"
+      "first_release_date": "2026-12-15"
     },
     {
       "id": "final-commit-424420",
@@ -219153,10 +219153,10 @@
       "id": "gridforged-434832",
       "igdb_id": 434832,
       "title": "Gridforged",
-      "release_date": "2027-03-31",
+      "release_date": "2027-09-30",
       "release_date_status": "unverified",
       "release_date_precision": "quarter",
-      "release_date_label": "Q1 2027",
+      "release_date_label": "Q3 2027",
       "platforms": [
         "PC (Microsoft Windows)",
         "Mac"
@@ -219164,17 +219164,17 @@
       "platform_releases": [
         {
           "platform": "PC",
-          "date": "2027-03-31",
+          "date": "2027-09-30",
           "precision": "quarter",
-          "label": "Q1 2027",
+          "label": "Q3 2027",
           "confidence": "unverified",
           "source": "IGDB"
         },
         {
           "platform": "Mac",
-          "date": "2027-03-31",
+          "date": "2027-09-30",
           "precision": "quarter",
-          "label": "Q1 2027",
+          "label": "Q3 2027",
           "confidence": "unverified",
           "source": "IGDB"
         }
@@ -219201,7 +219201,7 @@
         "igdb_visits": 1.497803578e-05
       },
       "popularity_signal_count": 1,
-      "first_release_date": "2027-03-31"
+      "first_release_date": "2027-09-30"
     },
     {
       "id": "mars-incremental-408669",
@@ -276083,6 +276083,299 @@
       "popularity_signals": {},
       "popularity_signal_count": 0,
       "first_release_date": "2027-09-30"
+    },
+    {
+      "id": "the-idolmaster-shiny-colors-count-out-440186",
+      "igdb_id": 440186,
+      "title": "The Idolmaster: Shiny Colors - Count Out",
+      "release_date": "2027-01-01",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 01, 2027",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "platform_releases": [
+        {
+          "platform": "iOS",
+          "date": "2027-01-01",
+          "precision": "day",
+          "label": "Jan 01, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Android",
+          "date": "2027-01-01",
+          "precision": "day",
+          "label": "Jan 01, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Visual Novel"
+      ],
+      "release_type": "Game",
+      "developer": "Bandai Namco Entertainment",
+      "publisher": "Bandai Namco Entertainment",
+      "description": "",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe442.jpg",
+      "store_links": [],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-01"
+    },
+    {
+      "id": "pebble-piper-440207",
+      "igdb_id": 440207,
+      "title": "Pebble Piper",
+      "release_date": "2027-01-01",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 01, 2027",
+      "platforms": [
+        "Web browser",
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-01",
+          "precision": "day",
+          "label": "Jan 01, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Web browser",
+          "date": "2027-01-01",
+          "precision": "day",
+          "label": "Jan 01, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Harshitkrhere",
+      "publisher": "Harshitkrhere",
+      "description": "Pebble Piper is a physics-based flying adventure game set in a miniature world of floating islands, windmills and mountain villages. Players control small stone characters equipped with gliders, navigating aerial courses using momentum, wind currents and controlled dives.\n\nThe game features 12 Classic courses alongside a cooperative campaign called Sky Post, in which players transport cargo, solve environmental puzzles, rescue teammates and restore a floating village through 26 challenges across five routes.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe44w.jpg",
+      "store_links": [],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-01"
+    },
+    {
+      "id": "last-relay-440143",
+      "igdb_id": 440143,
+      "title": "Last Relay",
+      "release_date": "2027-01-08",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 08, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-08",
+          "precision": "day",
+          "label": "Jan 08, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Shooter"
+      ],
+      "release_type": "Game",
+      "developer": "",
+      "publisher": "",
+      "description": "Your life support is in your best friend’s launcher. Last Relay is a first-person parkour shooter for 2–8 players. Party up online and fight over the last power cartridge on a failing space station. Steal it with a flying knee or catch it mid-flip and fire it back.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe41w.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5822250/Last_Relay/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-08"
+    },
+    {
+      "id": "night-watch-td-440197",
+      "igdb_id": 440197,
+      "title": "Night Watch TD",
+      "release_date": "2027-01-14",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 14, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-14",
+          "precision": "day",
+          "label": "Jan 14, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Strategy",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Gun&Don",
+      "publisher": "Gun&Don",
+      "description": "First-person tower defense for one to six players. Build towers from the top of the wall while the horde is already on its way. Fire one yourself when a shot really matters. Between waves, spend the loot in town. Three breaches and the run is over.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe44i.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5530960/Night_Watch_TD/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-14"
+    },
+    {
+      "id": "crown-banner-440173",
+      "igdb_id": 440173,
+      "title": "Crown & Banner",
+      "release_date": "2027-01-25",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Jan 25, 2027",
+      "platforms": [
+        "Android",
+        "PC (Microsoft Windows)",
+        "iOS",
+        "Mac"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-01-25",
+          "precision": "day",
+          "label": "Jan 25, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Mac",
+          "date": "2027-01-25",
+          "precision": "day",
+          "label": "Jan 25, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "iOS",
+          "date": "2027-01-25",
+          "precision": "day",
+          "label": "Jan 25, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        },
+        {
+          "platform": "Android",
+          "date": "2027-01-25",
+          "precision": "day",
+          "label": "Jan 25, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Real Time Strategy (RTS)",
+        "Strategy",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Fifth Temple Interactive",
+      "publisher": "Secret Plan",
+      "description": "Crown & Banner is an MMORTS inspired by the browser games of the 2000s, where the roads and outposts your empire builds become the battleground of the endgame. Buy once, play anywhere, forever free-to-win, Crown & Banner is a game where strategy and diplomacy (not money!) determine the outcome.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe43m.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/4926390"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-01-25"
+    },
+    {
+      "id": "hotel-keeper-440191",
+      "igdb_id": 440191,
+      "title": "Hotel Keeper",
+      "release_date": "2027-02-12",
+      "release_date_status": "unverified",
+      "release_date_precision": "day",
+      "release_date_label": "Feb 12, 2027",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "platform_releases": [
+        {
+          "platform": "PC",
+          "date": "2027-02-12",
+          "precision": "day",
+          "label": "Feb 12, 2027",
+          "confidence": "unverified",
+          "source": "IGDB"
+        }
+      ],
+      "genre": [
+        "Simulator",
+        "Indie"
+      ],
+      "release_type": "Game",
+      "developer": "Keeplr",
+      "publisher": "HeadArrow",
+      "description": "Hotel Keeper is a cozy first-person organizing simulator set in a grand hotel after a ball. Bedding, luggage, tableware and kitchen utensils lie scattered across five floors. Make every bed, lay every table and put 2,307 objects back in place before the guests come down to breakfast.\n\nEvery piece has a place of its own. Match what you carry to its outline, finish each room and restore perfect order throughout the hotel.",
+      "cover_image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coe44a.jpg",
+      "store_links": [
+        "https://store.steampowered.com/app/5916500/Hotel_Keeper/"
+      ],
+      "source": "IGDB",
+      "status": "upcoming",
+      "popularity_score": null,
+      "popularity_rank": null,
+      "popularity_status": "unranked",
+      "popularity_signals": {},
+      "popularity_signal_count": 0,
+      "first_release_date": "2027-02-12"
     }
   ]
 }
